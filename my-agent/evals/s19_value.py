@@ -7,7 +7,7 @@ from math import prod
 import sys
 
 ROOT = Path(__file__).resolve().parents[2]
-SKILL = ROOT / ".agents/skills/relaylab-router"
+SKILL = ROOT / ".agents/skills/frugalagent-router"
 sys.path.insert(0, str(SKILL / "scripts"))
 from relay_policy import Router
 

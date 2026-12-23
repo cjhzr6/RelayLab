@@ -109,7 +109,7 @@ def hook(event, docs, state, now):
             previous = marker.read_text(encoding="ascii").split()
             if len(previous) == 2 and previous[0] == version and 0 <= now-float(previous[1]) < 1800:
                 return {}
-        note = ("RelayLab：读 docs/brief.md，先核对最新目标、预算和验收。"
+        note = ("FrugalAgent：读 docs/brief.md，先核对最新目标、预算和验收。"
                 "优先比较可接受质量下的会员消耗。质疑旧结论，按证据报告。")
         if findings:
             note += "S17/S18 有归因限制，涉及实验请重跑 checkpoint_review.py。"
@@ -119,7 +119,7 @@ def hook(event, docs, state, now):
         except OSError:
             pass
     except (ValueError, OSError, KeyError, TypeError, IndexError, AttributeError):
-        note = "RelayLab 检查失败，结论暂不可信。请手动运行 my-agent/checkpoint_review.py 复核。"
+        note = "FrugalAgent 检查失败，结论暂不可信。请手动运行 my-agent/checkpoint_review.py 复核。"
     return {"hookSpecificOutput": {"hookEventName": name, "additionalContext": note}}
 
 

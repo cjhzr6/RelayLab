@@ -1,4 +1,0 @@
-interface:
-  display_name: "RelayLab Router"
-  short_description: "Plan verified model calls and group unresolved tasks"
-  default_prompt: "Use $relaylab-router to plan an affordable verified batch."

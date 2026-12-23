@@ -71,7 +71,7 @@ def schedule(cal, families, observe, *, online=True, first=None, cap=3, priority
     return trace
 
 
-def verified_batch(cal, jobs, invoke, *, cap=2):
+def verified_batch(cal, jobs, invoke, *, cap=2, max_calls=None):
     """Use local handlers first. Only approved briefs reach a trusted paid client.
 
     jobs are (family, brief, local_handler_or_None, independent_check).
@@ -106,6 +106,14 @@ def verified_batch(cal, jobs, invoke, *, cap=2):
         return dict(gate=ok is True, family=family, seconds=row["seconds"], cash=row["cash"],
                     finish=row["finish"] if type(ok) is bool else "unknown")
 
-    if remote:
+    if remote and max_calls is not None:
+        from .call_budget import plan
+        routes = plan(cal, [jobs[i][0] for i in remote], max_calls, cap)["routes"]
+        for j, route in enumerate(routes):
+            for arm in route:
+                row = observe(j, arm)
+                if row["gate"] or not eligible(row):
+                    break
+    elif remote:
         schedule(cal, [jobs[i][0] for i in remote], observe, cap=cap)
     return dict(trace=paths, host=[i for i in range(len(jobs)) if i not in accepted]), accepted

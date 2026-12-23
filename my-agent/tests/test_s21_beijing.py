@@ -117,3 +117,34 @@ def test_demo_preview_and_paid_guard(tmp_path, monkeypatch, capsys):
     with pytest.raises(SystemExit):
         cli.main()
     assert len(calls) == 1 and "run-a" not in calls[0]
+
+
+def test_local_verification_independent(monkeypatch, tmp_path, capsys):
+    """Inject plausible producer errors. Neither preview nor execution may accept them."""
+    from optimizer import beijing_jobs as cli
+    billing = dict(type="billing", rows=[["a", 5], ["a", 0], ["b", False]])
+    plan = dict(type="planning", seconds=2, checks=[[1, 2, -1], [2, 9, 0], [1, 2, -1]])
+    assert cli.verify_local(billing, '[0, ["b"]]')
+    assert not cli.verify_local(billing, '[false, ["b"]]')
+    assert cli.verify_local(plan, "[0, 2]")
+    for invalid in ["[0]", "[1]", "[0, 1]", "[false, 2]", "[2, 0]", "bad"]:
+        assert not cli.verify_local(plan, invalid)
+    monkeypatch.setattr(cli, "reconcile", lambda rows: [5, []])
+    monkeypatch.setattr(cli, "ci_plan", lambda cap, checks: [1])
+    batch = [billing, plan]
+    path = tmp_path / "jobs.json"
+    path.write_text(json.dumps(batch), encoding="utf8")
+    monkeypatch.setattr(sys, "argv", ["preview", str(path)])
+    cli.main()
+    report = json.loads(capsys.readouterr().out)
+    assert report["host"] == [0, 1] and report["local_results"] == {}
+    trace, accepted = verified_batch({}, cli.prepare(batch), None, cap=0)
+    assert trace["host"] == [0, 1] and not accepted
+
+
+def test_ci_tie_breaks():
+    """Lower time, then lexicographic ID order decide ties."""
+    from optimizer.beijing_jobs import verify_local
+    item = dict(type="planning", seconds=3, checks=[[3, 1, -1], [2, 1, -1], [2, 1, -1]])
+    assert verify_local(item, "[1]")
+    assert not verify_local(item, "[0]") and not verify_local(item, "[2]")

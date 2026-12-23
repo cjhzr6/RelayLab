@@ -1,4 +1,4 @@
-"""Offline smoke and delivery checks for RelayLab."""
+"""Offline smoke and delivery checks for FrugalAgent."""
 import json
 from pathlib import Path
 

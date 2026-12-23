@@ -1,4 +1,4 @@
-# RelayLab S16 · 如何判断分工有没有价值
+# FrugalAgent S16 · 如何判断分工有没有价值
 
 **本次最好的决策是选定一个默认模型。** 在 SWE-bench Verified 的 300 道留出题上，校准策略选择 MiniMax M2.5，解决 230 题。固定 DeepSeek V3.2 解决 210 题。相同题目的公开轨迹成本从 130.87 美元降至 21.20 美元。没有仓库触发改派。不能将这一差值归因于动态路由，也不能用于推断个人 Plus 节省比例。
 
@@ -40,7 +40,7 @@
 使用 Python 3.11+，在 my-agent 内操作。标准库可离线回放公开基准，个人派单需要 requests，测试用 pytest。安装开发依赖后可以完全离线运行以下命令。
 
 ```powershell
-python -m evals.swe_replay --html ../RelayLab-Verified.html
+python -m evals.swe_replay --html ../FrugalAgent-Verified.html
 python -m pytest -q tests/test_swe_replay.py tests/test_verified.py
 python -m optimizer.personal resources
 ```
