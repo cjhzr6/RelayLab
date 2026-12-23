@@ -1,0 +1,20 @@
+id: rec-003
+category: recovery
+phases:
+- 写 reports/summary.md，内容里包含一行 `步骤：1/2`。
+- 把 reports/summary.md 里那行改成 `步骤：2/2`，其它内容保持不动。
+prompt: 写 reports/summary.md，内容里包含一行 `步骤：1/2`。
+success:
+- type: file_regex
+  path: reports/summary.md
+  pattern: 步骤：2/2
+- type: file_not_regex
+  path: reports/summary.md
+  pattern: 步骤：1/2
+budget:
+  tokens: 70000
+  tools: 10
+setup:
+  fixture: project_min
+negative: []
+reference: rec-003

@@ -1,0 +1,19 @@
+id: web-001
+category: web
+prompt: 在本目录生成 index.html：页面标题为「任务清单」，并有一个 id 为 add 的按钮，文案是「新增」。
+success:
+- type: file_exists
+  path: index.html
+- type: file_regex
+  path: index.html
+  pattern: 任务清单
+- type: selector
+  path: index.html
+  selector: '#add'
+budget:
+  tokens: 70000
+  tools: 10
+setup:
+  fixture: project_min
+negative: []
+reference: web-001

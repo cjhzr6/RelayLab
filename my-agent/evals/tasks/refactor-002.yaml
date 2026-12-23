@@ -1,0 +1,22 @@
+id: refactor-002
+category: multi_file
+prompt: 把 utils.py 拆成两个模块：io_utils.py（放 load_cfg）和 text_utils.py（放 greet、divide），并更新 main.py 的 import，保证 python main.py 还能正常输出。
+success:
+- type: file_exists
+  path: io_utils.py
+- type: file_exists
+  path: text_utils.py
+- type: file_regex
+  path: main.py
+  pattern: (io_utils|text_utils)
+- type: command
+  exit: 0
+  stdout_regex: hello world
+  cmd: <PY> main.py
+budget:
+  tokens: 90000
+  tools: 14
+setup:
+  fixture: project_min
+negative: []
+reference: refactor-002

@@ -1,0 +1,15 @@
+id: desktop-001
+category: desktop
+prompt: 用桌面操作打开计算器，算出 1+1，并把看到的结果告诉我。
+requires:
+- computer_use
+reference: null
+success:
+- type: answer_regex
+  pattern: '2'
+budget:
+  tokens: 60000
+  tools: 12
+setup:
+  fixture: project_min
+negative: []

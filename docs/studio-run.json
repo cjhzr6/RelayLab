@@ -1,0 +1,21 @@
+{
+  "task": "H2",
+  "scene": "base",
+  "mode": "balanced",
+  "signal": "ready",
+  "attempts": [
+    {
+      "model": "D",
+      "tokens": 374,
+      "public": "pass",
+      "hidden": "pass"
+    }
+  ],
+  "status": "pass",
+  "reason": "16 fixtures passed",
+  "model": "D",
+  "audit": false,
+  "repair": false,
+  "milestone": "calendar 1..31 verified",
+  "sql": "WITH RECURSIVE days(day) AS (\n  SELECT 1 UNION ALL SELECT day+1 FROM days WHERE day<31\n),\ndaily_net AS (\n  SELECT d.day, COALESCE(SUM(CASE WHEN o.status = 'paid' THEN o.cents WHEN o.status = 'refund' THEN -o.cents ELSE 0 END), 0) AS net\n  FROM days d\n  LEFT JOIN orders o ON o.day = d.day\n  GROUP BY d.day\n),\nrolling AS (\n  SELECT day, net,\n         SUM(net) OVER (ORDER BY day ROWS BETWEEN 2 PRECEDING AND CURRENT ROW) AS rolling_net\n  FROM daily_net\n)\nSELECT day, rolling_net AS value\nFROM rolling\nWHERE rolling_net = (SELECT MAX(rolling_net) FROM rolling)\nORDER BY day ASC\nLIMIT 1;"
+}

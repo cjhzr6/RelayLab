@@ -1,0 +1,24 @@
+id: refactor-001
+category: multi_file
+prompt: 把常量 DEFAULT_MODEL 重命名为 MODEL_NAME，config.py 与 utils.py 都要改，确保 main.py 仍能正常输出模型名。
+success:
+- type: file_not_regex
+  path: config.py
+  pattern: \bDEFAULT_MODEL\b
+- type: file_not_regex
+  path: utils.py
+  pattern: \bDEFAULT_MODEL\b
+- type: file_regex
+  path: config.py
+  pattern: MODEL_NAME\s*=
+- type: command
+  exit: 0
+  stdout_regex: deepseek-flash
+  cmd: <PY> main.py
+budget:
+  tokens: 80000
+  tools: 12
+setup:
+  fixture: project_min
+negative: []
+reference: refactor-001

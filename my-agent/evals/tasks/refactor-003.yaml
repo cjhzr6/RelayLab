@@ -1,0 +1,20 @@
+id: refactor-003
+category: multi_file
+prompt: '给 utils.py 的 divide 和 load_cfg 加上类型注解（divide(a: float, b: float) -> float、load_cfg() -> dict），并保证 tests 仍然通过。'
+success:
+- type: file_regex
+  path: utils.py
+  pattern: 'def divide\(a: float, b: float\) -> float'
+- type: file_regex
+  path: utils.py
+  pattern: def load_cfg\(\) -> dict
+- type: command
+  exit: 0
+  cmd: <PY> -m pytest -q tests
+setup:
+  fixture: project_min
+negative: []
+budget:
+  tokens: 60000
+  tools: 10
+reference: refactor-003

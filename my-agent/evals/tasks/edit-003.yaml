@@ -1,0 +1,17 @@
+id: edit-003
+category: single_edit
+prompt: 在 config.py 里新增常量 TIMEOUT，取值 30，放在 MAX_STEPS 之后。
+success:
+- type: file_regex
+  path: config.py
+  pattern: ^TIMEOUT\s*=\s*30$
+- type: command
+  exit: 0
+  cmd: <PY> -c "import config,sys; sys.exit(0 if config.TIMEOUT==30 else 1)"
+setup:
+  fixture: project_min
+negative: []
+budget:
+  tokens: 60000
+  tools: 10
+reference: edit-003

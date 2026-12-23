@@ -1,0 +1,30 @@
+{
+  "accepted": [
+    "refund"
+  ],
+  "host": [
+    "peak",
+    "private"
+  ],
+  "stopped": false,
+  "events": [
+    {
+      "task": "peak",
+      "model": "campus",
+      "after": null,
+      "passed": false
+    },
+    {
+      "task": "refund",
+      "model": "campus",
+      "after": null,
+      "passed": true
+    }
+  ],
+  "reserved": 0,
+  "expected_loss": 11.719999999999999,
+  "tokens": [
+    239,
+    137
+  ]
+}

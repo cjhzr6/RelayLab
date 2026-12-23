@@ -1,0 +1,19 @@
+id: web-005
+category: web
+prompt: 生成 404.html：包含 viewport 的 meta 标签，以及一个指向 index.html 的返回链接。
+success:
+- type: file_exists
+  path: 404.html
+- type: file_regex
+  path: 404.html
+  pattern: name="viewport"
+- type: selector
+  path: 404.html
+  selector: a
+budget:
+  tokens: 70000
+  tools: 10
+setup:
+  fixture: project_min
+negative: []
+reference: web-005

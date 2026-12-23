@@ -1,0 +1,323 @@
+{
+  "usage": {
+    "source": "school",
+    "attempts": [
+      {
+        "model": "deepseek-v4-flash",
+        "tokens": 228,
+        "reason": "host_review_required",
+        "seconds": 1.672,
+        "raw": "```json\n[\n  [],\n  [[\"a\", 5], [\"a\", 3]],\n  [[\"x\", 10], [\"x\", null]],\n  [[\"j1\", 4], [\"j1\", true]],\n  [[\"j1\", -2]],\n  [[\"a\", 1], [\"b\", 2], [\"a\", 3]],\n  [[\"j1\", 0], [\"j2\", 7], [\"j1\", 0]]\n]\n```",
+        "sha256": "c1e44997e653fe1b18559b0d26ab49d5cce5488270972cd4a4610696d430ed77",
+        "passed": false
+      },
+      {
+        "model": "qwen3.8-27b",
+        "tokens": 1015,
+        "reason": "host_review_required",
+        "seconds": 47.516,
+        "raw": "\n\n[\n  [[\"a\", null], [\"a\", 1]],\n  [[\"a\", 7], [\"a\", 3]],\n  [[\"a\", 1], [\"b\", 2]],\n  [[\"a\", 1], [\"a\", true]],\n  [[\"a\", 1], [\"a\", -1]]\n]",
+        "sha256": "772cc5b7c2ce2330b532d9f9049fddcd8ba42c31623f9695ffbdf72b3f9583f7",
+        "passed": true
+      }
+    ],
+    "cases": [
+      {
+        "rows": [
+          [
+            "a",
+            null
+          ],
+          [
+            "a",
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "rows": [
+          [
+            "a",
+            7
+          ],
+          [
+            "a",
+            3
+          ]
+        ],
+        "expected": 3
+      },
+      {
+        "rows": [
+          [
+            "a",
+            1
+          ],
+          [
+            "b",
+            2
+          ]
+        ],
+        "expected": 3
+      },
+      {
+        "rows": [
+          [
+            "a",
+            1
+          ],
+          [
+            "a",
+            true
+          ]
+        ],
+        "expected": null
+      },
+      {
+        "rows": [
+          [
+            "a",
+            1
+          ],
+          [
+            "a",
+            -1
+          ]
+        ],
+        "expected": null
+      }
+    ]
+  },
+  "fresh": {
+    "source": "Codex",
+    "attempts": [
+      {
+        "model": "qwen3.8-27b",
+        "tokens": null,
+        "reason": "ReadTimeout",
+        "seconds": 75.281
+      }
+    ],
+    "cases": [
+      {
+        "rows": [
+          [
+            "a",
+            "1",
+            "pass"
+          ],
+          [
+            "b",
+            "2",
+            "pass"
+          ]
+        ],
+        "expected": [
+          "a",
+          "b"
+        ]
+      },
+      {
+        "rows": [
+          [
+            "t",
+            "1",
+            "unknown"
+          ]
+        ],
+        "expected": []
+      },
+      {
+        "rows": [
+          [
+            "a",
+            "1",
+            "fail"
+          ],
+          [
+            "a",
+            "2",
+            "fail"
+          ],
+          [
+            "a",
+            "1",
+            "pass"
+          ]
+        ],
+        "expected": [
+          "a"
+        ]
+      },
+      {
+        "rows": [
+          [
+            "t",
+            "1",
+            "fail"
+          ],
+          [
+            "t",
+            "1",
+            "pass"
+          ]
+        ],
+        "expected": []
+      }
+    ]
+  },
+  "pairs": {
+    "source": "school",
+    "attempts": [
+      {
+        "model": "deepseek-v4.1-flash",
+        "tokens": 1210,
+        "reason": "host_review_required",
+        "seconds": 33.109,
+        "raw": "[[],[ [true,true],[true,true],[false,false] ],[[true,false],[true,false],[false,true]],[[false,true],[false,true],[true,false]],[[1,true],[true,null],[\"x\",false],[false,2]],[[true,true],[false,false],[true,false],[false,true],[true,true]]]",
+        "sha256": "2ffc84d997ba90965572b3fb564ab28b4921bc785f45a12070937e7a2e8a0bc2",
+        "passed": true
+      }
+    ],
+    "cases": [
+      {
+        "rows": [],
+        "expected": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rows": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "expected": [
+          2,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "rows": [
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        "expected": [
+          0,
+          2,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "rows": [
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            false
+          ]
+        ],
+        "expected": [
+          0,
+          1,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "rows": [
+          [
+            1,
+            true
+          ],
+          [
+            true,
+            null
+          ],
+          [
+            "x",
+            false
+          ],
+          [
+            false,
+            2
+          ]
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      },
+      {
+        "rows": [
+          [
+            true,
+            true
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "expected": [
+          2,
+          1,
+          1,
+          1,
+          0
+        ]
+      }
+    ]
+  }
+}

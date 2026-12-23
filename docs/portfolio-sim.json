@@ -1,0 +1,90 @@
+{
+  "stable": {
+    "fixed_A": {
+      "accepted": 91.2,
+      "host": 0,
+      "cash": 0,
+      "paid_calls": 0,
+      "seconds": 2160
+    },
+    "fixed_B": {
+      "accepted": 90.25,
+      "host": 0,
+      "cash": 0,
+      "paid_calls": 0,
+      "seconds": 2160
+    },
+    "fixed_C": {
+      "accepted": 102.35,
+      "host": 0,
+      "cash": 0.1488,
+      "paid_calls": 120,
+      "seconds": 480
+    },
+    "frozen": {
+      "accepted": 91.2,
+      "host": 0,
+      "cash": 0,
+      "paid_calls": 0,
+      "seconds": 2160
+    },
+    "window": {
+      "accepted": 108.75,
+      "host": 0,
+      "cash": 0.01147,
+      "paid_calls": 9.25,
+      "seconds": 2030.5
+    },
+    "adaptive": {
+      "accepted": 110.7,
+      "host": 0,
+      "cash": 0.01798,
+      "paid_calls": 14.5,
+      "seconds": 1957
+    }
+  },
+  "shift": {
+    "fixed_A": {
+      "accepted": 91.75,
+      "host": 0,
+      "cash": 0,
+      "paid_calls": 0,
+      "seconds": 2160
+    },
+    "fixed_B": {
+      "accepted": 90.35,
+      "host": 0,
+      "cash": 0,
+      "paid_calls": 0,
+      "seconds": 2160
+    },
+    "fixed_C": {
+      "accepted": 102.35,
+      "host": 0,
+      "cash": 0.1488,
+      "paid_calls": 120,
+      "seconds": 480
+    },
+    "frozen": {
+      "accepted": 91.75,
+      "host": 0,
+      "cash": 0,
+      "paid_calls": 0,
+      "seconds": 2160
+    },
+    "window": {
+      "accepted": 92.4,
+      "host": 0,
+      "cash": 0.013268,
+      "paid_calls": 10.7,
+      "seconds": 2010.2
+    },
+    "adaptive": {
+      "accepted": 98.3,
+      "host": 0,
+      "cash": 0.019158,
+      "paid_calls": 15.45,
+      "seconds": 1943.7
+    }
+  }
+}

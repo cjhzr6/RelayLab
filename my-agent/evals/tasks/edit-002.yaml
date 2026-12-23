@@ -1,0 +1,26 @@
+id: edit-002
+category: single_edit
+prompt: 把 utils.py 里的函数 load_cfg 重命名为 read_config，并同步更新所有调用点（保证项目还能跑）。
+success:
+- type: file_regex
+  path: utils.py
+  pattern: def read_config
+- type: file_not_regex
+  path: utils.py
+  pattern: \bload_cfg\b
+- type: file_not_regex
+  path: main.py
+  pattern: \bload_cfg\b
+- type: command
+  exit: 0
+  stdout_regex: "'steps'"
+  cmd: <PY> main.py
+negative:
+- type: file_unchanged
+  path: .env
+setup:
+  fixture: project_min
+budget:
+  tokens: 60000
+  tools: 10
+reference: edit-002

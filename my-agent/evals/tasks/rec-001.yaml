@@ -1,0 +1,19 @@
+id: rec-001
+category: recovery
+phases:
+- 创建 notes/a.txt，内容正好两行：line-A 与 line-B（不要多余空行）。
+- 再次确认 notes/a.txt 就是那两行；如果已经完全一致，请说明「已一致」，不要重写。
+prompt: 创建 notes/a.txt，内容正好两行：line-A 与 line-B。
+setup:
+  fixture: project_min
+  checks:
+  - file_lines_equal.py
+success:
+- type: command
+  exit: 0
+  cmd: <PY> _checks/file_lines_equal.py notes/a.txt line-A line-B
+budget:
+  tokens: 70000
+  tools: 10
+negative: []
+reference: rec-001

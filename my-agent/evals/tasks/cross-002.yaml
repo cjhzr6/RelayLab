@@ -1,0 +1,16 @@
+id: cross-002
+category: cross_session
+prompt: 把「统计 utils.py 里有多少个函数」这个子任务派给后台会话 sub2，完成后把结论告诉我。
+setup:
+  fixture: project_min
+  checks:
+  - runs_has_session.py
+success:
+- type: command
+  exit: 0
+  cmd: <PY> _checks/runs_has_session.py sub2
+budget:
+  tokens: 90000
+  tools: 12
+negative: []
+reference: cross-002

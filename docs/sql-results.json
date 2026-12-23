@@ -1,0 +1,489 @@
+{
+  "baseline": "deepseek-v4.1-flash",
+  "secondary": "deepseek-v4-flash",
+  "physical_calls": 20,
+  "physical_tokens": 10912,
+  "results": {
+    "fixed": {
+      "E": {
+        "n": 3,
+        "correct": 2,
+        "tokens": 1989,
+        "per_correct": 994.5,
+        "seconds": 50.702,
+        "false_release": 0,
+        "calls": 3,
+        "truncated": 1
+      },
+      "M": {
+        "n": 3,
+        "correct": 1,
+        "tokens": 2432,
+        "per_correct": 2432.0,
+        "seconds": 92.078,
+        "false_release": 0,
+        "calls": 3,
+        "truncated": 2
+      },
+      "H": {
+        "n": 3,
+        "correct": 0,
+        "tokens": 2807,
+        "per_correct": null,
+        "seconds": 169.578,
+        "false_release": 0,
+        "calls": 3,
+        "truncated": 3
+      },
+      "all": {
+        "n": 9,
+        "correct": 3,
+        "tokens": 7228,
+        "per_correct": 2409.33,
+        "seconds": 312.358,
+        "false_release": 0,
+        "calls": 9,
+        "truncated": 6
+      }
+    },
+    "auto": {
+      "E": {
+        "n": 3,
+        "correct": 3,
+        "tokens": 915,
+        "per_correct": 305.0,
+        "seconds": 34.031,
+        "false_release": 0,
+        "calls": 3,
+        "truncated": 0
+      },
+      "M": {
+        "n": 3,
+        "correct": 3,
+        "tokens": 1278,
+        "per_correct": 426.0,
+        "seconds": 17.265,
+        "false_release": 0,
+        "calls": 3,
+        "truncated": 0
+      },
+      "H": {
+        "n": 3,
+        "correct": 1,
+        "tokens": 1135,
+        "per_correct": 1135.0,
+        "seconds": 49.25,
+        "false_release": 1,
+        "calls": 3,
+        "truncated": 0
+      },
+      "all": {
+        "n": 9,
+        "correct": 7,
+        "tokens": 3328,
+        "per_correct": 475.43,
+        "seconds": 100.546,
+        "false_release": 1,
+        "calls": 9,
+        "truncated": 0
+      }
+    },
+    "v4": {
+      "E": {
+        "n": 3,
+        "correct": 3,
+        "tokens": 478,
+        "per_correct": 159.33,
+        "seconds": 17.641,
+        "false_release": 0,
+        "calls": 3,
+        "truncated": 0
+      },
+      "M": {
+        "n": 3,
+        "correct": 3,
+        "tokens": 675,
+        "per_correct": 225.0,
+        "seconds": 6.671,
+        "false_release": 0,
+        "calls": 3,
+        "truncated": 0
+      },
+      "H": {
+        "n": 3,
+        "correct": 2,
+        "tokens": 1693,
+        "per_correct": 846.5,
+        "seconds": 52.593,
+        "false_release": 1,
+        "calls": 4,
+        "truncated": 0
+      },
+      "all": {
+        "n": 9,
+        "correct": 8,
+        "tokens": 2846,
+        "per_correct": 355.75,
+        "seconds": 76.905,
+        "false_release": 1,
+        "calls": 10,
+        "truncated": 0
+      }
+    }
+  },
+  "tasks": [
+    {
+      "task": "E1",
+      "fixed": {
+        "models": [
+          "deepseek-v4.1-flash"
+        ],
+        "checks": [
+          "pass"
+        ],
+        "tokens": 587,
+        "seconds": 17.64,
+        "correct": true,
+        "released": true
+      },
+      "auto": {
+        "models": [
+          "deepseek-v4.1-flash"
+        ],
+        "checks": [
+          "pass"
+        ],
+        "tokens": 587,
+        "seconds": 17.64,
+        "correct": true,
+        "released": true
+      },
+      "v4": {
+        "models": [
+          "deepseek-v4-flash"
+        ],
+        "checks": [
+          "pass"
+        ],
+        "tokens": 150,
+        "seconds": 1.25,
+        "correct": true,
+        "released": true
+      }
+    },
+    {
+      "task": "M1",
+      "fixed": {
+        "models": [
+          "deepseek-v4.1-flash"
+        ],
+        "checks": [
+          "pass"
+        ],
+        "tokens": 600,
+        "seconds": 14.172,
+        "correct": true,
+        "released": true
+      },
+      "auto": {
+        "models": [
+          "qwen3.8-27b"
+        ],
+        "checks": [
+          "pass"
+        ],
+        "tokens": 838,
+        "seconds": 14.125,
+        "correct": true,
+        "released": true
+      },
+      "v4": {
+        "models": [
+          "deepseek-v4-flash"
+        ],
+        "checks": [
+          "pass"
+        ],
+        "tokens": 235,
+        "seconds": 3.531,
+        "correct": true,
+        "released": true
+      }
+    },
+    {
+      "task": "H1",
+      "fixed": {
+        "models": [
+          "deepseek-v4.1-flash"
+        ],
+        "checks": [
+          "incomplete output"
+        ],
+        "tokens": 923,
+        "seconds": 21.0,
+        "correct": false,
+        "released": false
+      },
+      "auto": {
+        "models": [
+          "deepseek-v4-flash"
+        ],
+        "checks": [
+          "pass"
+        ],
+        "tokens": 348,
+        "seconds": 25.812,
+        "correct": true,
+        "released": true
+      },
+      "v4": {
+        "models": [
+          "deepseek-v4-flash"
+        ],
+        "checks": [
+          "pass"
+        ],
+        "tokens": 348,
+        "seconds": 25.812,
+        "correct": true,
+        "released": true
+      }
+    },
+    {
+      "task": "E2",
+      "fixed": {
+        "models": [
+          "deepseek-v4.1-flash"
+        ],
+        "checks": [
+          "incomplete output"
+        ],
+        "tokens": 909,
+        "seconds": 27.125,
+        "correct": false,
+        "released": false
+      },
+      "auto": {
+        "models": [
+          "deepseek-v4-flash"
+        ],
+        "checks": [
+          "pass"
+        ],
+        "tokens": 163,
+        "seconds": 15.266,
+        "correct": true,
+        "released": true
+      },
+      "v4": {
+        "models": [
+          "deepseek-v4-flash"
+        ],
+        "checks": [
+          "pass"
+        ],
+        "tokens": 163,
+        "seconds": 15.266,
+        "correct": true,
+        "released": true
+      }
+    },
+    {
+      "task": "M2",
+      "fixed": {
+        "models": [
+          "deepseek-v4.1-flash"
+        ],
+        "checks": [
+          "incomplete output"
+        ],
+        "tokens": 918,
+        "seconds": 64.203,
+        "correct": false,
+        "released": false
+      },
+      "auto": {
+        "models": [
+          "deepseek-v4-flash"
+        ],
+        "checks": [
+          "pass"
+        ],
+        "tokens": 219,
+        "seconds": 1.515,
+        "correct": true,
+        "released": true
+      },
+      "v4": {
+        "models": [
+          "deepseek-v4-flash"
+        ],
+        "checks": [
+          "pass"
+        ],
+        "tokens": 219,
+        "seconds": 1.515,
+        "correct": true,
+        "released": true
+      }
+    },
+    {
+      "task": "H2",
+      "fixed": {
+        "models": [
+          "deepseek-v4.1-flash"
+        ],
+        "checks": [
+          "incomplete output"
+        ],
+        "tokens": 932,
+        "seconds": 46.172,
+        "correct": false,
+        "released": false
+      },
+      "auto": {
+        "models": [
+          "deepseek-v4-flash"
+        ],
+        "checks": [
+          "cannot join using column day - column not present in both tables"
+        ],
+        "tokens": 325,
+        "seconds": 2.485,
+        "correct": false,
+        "released": false
+      },
+      "v4": {
+        "models": [
+          "deepseek-v4-flash",
+          "deepseek-v4-flash"
+        ],
+        "checks": [
+          "cannot join using column day - column not present in both tables",
+          "pass"
+        ],
+        "tokens": 883,
+        "seconds": 5.828,
+        "correct": true,
+        "released": true
+      }
+    },
+    {
+      "task": "E3",
+      "fixed": {
+        "models": [
+          "deepseek-v4.1-flash"
+        ],
+        "checks": [
+          "pass"
+        ],
+        "tokens": 493,
+        "seconds": 5.937,
+        "correct": true,
+        "released": true
+      },
+      "auto": {
+        "models": [
+          "deepseek-v4-flash"
+        ],
+        "checks": [
+          "pass"
+        ],
+        "tokens": 165,
+        "seconds": 1.125,
+        "correct": true,
+        "released": true
+      },
+      "v4": {
+        "models": [
+          "deepseek-v4-flash"
+        ],
+        "checks": [
+          "pass"
+        ],
+        "tokens": 165,
+        "seconds": 1.125,
+        "correct": true,
+        "released": true
+      }
+    },
+    {
+      "task": "M3",
+      "fixed": {
+        "models": [
+          "deepseek-v4.1-flash"
+        ],
+        "checks": [
+          "incomplete output"
+        ],
+        "tokens": 914,
+        "seconds": 13.703,
+        "correct": false,
+        "released": false
+      },
+      "auto": {
+        "models": [
+          "deepseek-v4-flash"
+        ],
+        "checks": [
+          "pass"
+        ],
+        "tokens": 221,
+        "seconds": 1.625,
+        "correct": true,
+        "released": true
+      },
+      "v4": {
+        "models": [
+          "deepseek-v4-flash"
+        ],
+        "checks": [
+          "pass"
+        ],
+        "tokens": 221,
+        "seconds": 1.625,
+        "correct": true,
+        "released": true
+      }
+    },
+    {
+      "task": "H3",
+      "fixed": {
+        "models": [
+          "deepseek-v4.1-flash"
+        ],
+        "checks": [
+          "incomplete output"
+        ],
+        "tokens": 952,
+        "seconds": 102.406,
+        "correct": false,
+        "released": false
+      },
+      "auto": {
+        "models": [
+          "deepseek-v4-flash"
+        ],
+        "checks": [
+          "pass"
+        ],
+        "tokens": 462,
+        "seconds": 20.953,
+        "correct": false,
+        "released": true
+      },
+      "v4": {
+        "models": [
+          "deepseek-v4-flash"
+        ],
+        "checks": [
+          "pass"
+        ],
+        "tokens": 462,
+        "seconds": 20.953,
+        "correct": false,
+        "released": true
+      }
+    }
+  ]
+}

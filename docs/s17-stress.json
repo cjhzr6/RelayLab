@@ -1,0 +1,88 @@
+{
+  "cost": {
+    "calls": 14,
+    "tokens": 6552,
+    "unknown": 0,
+    "cash": "0.0096859",
+    "seconds": 75.97,
+    "trace": [
+      [
+        "0-0D"
+      ],
+      [
+        "1-0D"
+      ],
+      [
+        "2-0D",
+        "2-0Q"
+      ],
+      [
+        "3-0D",
+        "3-0Q"
+      ],
+      [
+        "4-0D",
+        "4-0Q"
+      ],
+      [
+        "5-0D",
+        "5-0Q"
+      ],
+      [
+        "6-0D",
+        "6-0Q"
+      ],
+      [
+        "7-0D",
+        "7-0Q"
+      ]
+    ]
+  },
+  "escalated": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "host": {
+    "usage": {
+      "input_tokens": 16460,
+      "cached_input_tokens": 10624,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 470,
+      "reasoning_output_tokens": 113
+    },
+    "seconds": 22.81
+  },
+  "wins": {
+    "D": [
+      0,
+      1
+    ],
+    "Q": [
+      1,
+      2,
+      3
+    ],
+    "GPT": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "cascade": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  }
+}

@@ -1,0 +1,1547 @@
+{
+  "direct": {
+    "seconds": 41.55,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 10624,
+      "input_tokens": 17019,
+      "output_tokens": 1409,
+      "reasoning_output_tokens": 428
+    },
+    "wins": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "extension": {
+    "calls": 12,
+    "cash": "0.0026416",
+    "count": 6,
+    "escalated": [
+      4,
+      6,
+      7
+    ],
+    "host": {
+      "seconds": 21.36,
+      "usage": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 10624,
+        "input_tokens": 16310,
+        "output_tokens": 387,
+        "reasoning_output_tokens": 194
+      }
+    },
+    "host_wins": [
+      4,
+      6,
+      7
+    ],
+    "seconds": 48.92,
+    "tokens": 3734,
+    "trace": [
+      [
+        "0-0D"
+      ],
+      [
+        "1-0D"
+      ],
+      [
+        "2-0D",
+        "2-0Qwrong rows or ordering"
+      ],
+      [
+        "3-0D"
+      ],
+      [
+        "4-0D",
+        "4-0Qwrong rows or ordering"
+      ],
+      [
+        "5-0D"
+      ],
+      [
+        "6-0D",
+        "6-0Qmissed mutants"
+      ],
+      [
+        "7-0D",
+        "7-0Qmissed mutants"
+      ]
+    ],
+    "unknown": 0,
+    "wins": [
+      0,
+      1,
+      2,
+      4,
+      6,
+      7
+    ]
+  },
+  "hint": {
+    "seconds": 20.59,
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 10624,
+      "input_tokens": 17032,
+      "output_tokens": 242,
+      "reasoning_output_tokens": 18
+    }
+  },
+  "policies": {
+    "0-D-none": {
+      "calls": 8,
+      "cash": "0",
+      "count": 2,
+      "seconds": 18.83,
+      "tokens": 2332,
+      "trace": [
+        [
+          "0-0D"
+        ],
+        [
+          "1-0D"
+        ],
+        [
+          "2-0D"
+        ],
+        [
+          "3-0D"
+        ],
+        [
+          "4-0D"
+        ],
+        [
+          "5-0D"
+        ],
+        [
+          "6-0D"
+        ],
+        [
+          "7-0D"
+        ]
+      ],
+      "unknown": 0,
+      "wins": [
+        0,
+        1
+      ]
+    },
+    "0-D-same": {
+      "calls": 12,
+      "cash": "0",
+      "count": 2,
+      "seconds": 64.34,
+      "tokens": 3538,
+      "trace": [
+        [
+          "0-0D"
+        ],
+        [
+          "1-0D"
+        ],
+        [
+          "2-0D",
+          "2-0Dwrong rows or ordering"
+        ],
+        [
+          "3-0D"
+        ],
+        [
+          "4-0D",
+          "4-0Dwrong rows or ordering"
+        ],
+        [
+          "5-0D"
+        ],
+        [
+          "6-0D",
+          "6-0Dmissed mutants"
+        ],
+        [
+          "7-0D",
+          "7-0Dmissed mutants"
+        ]
+      ],
+      "unknown": 0,
+      "wins": [
+        0,
+        1
+      ]
+    },
+    "0-D-switch": {
+      "calls": 12,
+      "cash": "0.0026416",
+      "count": 3,
+      "seconds": 27.56,
+      "tokens": 3734,
+      "trace": [
+        [
+          "0-0D"
+        ],
+        [
+          "1-0D"
+        ],
+        [
+          "2-0D",
+          "2-0Qwrong rows or ordering"
+        ],
+        [
+          "3-0D"
+        ],
+        [
+          "4-0D",
+          "4-0Qwrong rows or ordering"
+        ],
+        [
+          "5-0D"
+        ],
+        [
+          "6-0D",
+          "6-0Qmissed mutants"
+        ],
+        [
+          "7-0D",
+          "7-0Qmissed mutants"
+        ]
+      ],
+      "unknown": 0,
+      "wins": [
+        0,
+        1,
+        2
+      ]
+    },
+    "0-Q-none": {
+      "calls": 8,
+      "cash": "0.0107080",
+      "count": 3,
+      "seconds": 38.02,
+      "tokens": 4816,
+      "trace": [
+        [
+          "0-0Q"
+        ],
+        [
+          "1-0Q"
+        ],
+        [
+          "2-0Q"
+        ],
+        [
+          "3-0Q"
+        ],
+        [
+          "4-0Q"
+        ],
+        [
+          "5-0Q"
+        ],
+        [
+          "6-0Q"
+        ],
+        [
+          "7-0Q"
+        ]
+      ],
+      "unknown": 0,
+      "wins": [
+        1,
+        2,
+        3
+      ]
+    },
+    "0-Q-same": {
+      "calls": 11,
+      "cash": "0.0121194",
+      "count": 3,
+      "seconds": 42.76,
+      "tokens": 5635,
+      "trace": [
+        [
+          "0-0Q"
+        ],
+        [
+          "1-0Q"
+        ],
+        [
+          "2-0Q"
+        ],
+        [
+          "3-0Q"
+        ],
+        [
+          "4-0Q",
+          "4-0Qunsupported or invalid syntax"
+        ],
+        [
+          "5-0Q"
+        ],
+        [
+          "6-0Q",
+          "6-0Qinvalid input"
+        ],
+        [
+          "7-0Q",
+          "7-0Qmissed mutants"
+        ]
+      ],
+      "unknown": 0,
+      "wins": [
+        1,
+        2,
+        3
+      ]
+    },
+    "0-Q-switch": {
+      "calls": 11,
+      "cash": "0.0107080",
+      "count": 3,
+      "seconds": 43.17,
+      "tokens": 5521,
+      "trace": [
+        [
+          "0-0Q"
+        ],
+        [
+          "1-0Q"
+        ],
+        [
+          "2-0Q"
+        ],
+        [
+          "3-0Q"
+        ],
+        [
+          "4-0Q",
+          "4-0Dunsupported or invalid syntax"
+        ],
+        [
+          "5-0Q"
+        ],
+        [
+          "6-0Q",
+          "6-0Dinvalid input"
+        ],
+        [
+          "7-0Q",
+          "7-0Dmissed mutants"
+        ]
+      ],
+      "unknown": 0,
+      "wins": [
+        1,
+        2,
+        3
+      ]
+    },
+    "0-auto-none": {
+      "calls": 8,
+      "cash": "0",
+      "count": 2,
+      "seconds": 18.83,
+      "tokens": 2332,
+      "trace": [
+        [
+          "0-0D"
+        ],
+        [
+          "1-0D"
+        ],
+        [
+          "2-0D"
+        ],
+        [
+          "3-0D"
+        ],
+        [
+          "4-0D"
+        ],
+        [
+          "5-0D"
+        ],
+        [
+          "6-0D"
+        ],
+        [
+          "7-0D"
+        ]
+      ],
+      "unknown": 0,
+      "wins": [
+        0,
+        1
+      ]
+    },
+    "0-auto-same": {
+      "calls": 12,
+      "cash": "0",
+      "count": 2,
+      "seconds": 64.34,
+      "tokens": 3538,
+      "trace": [
+        [
+          "0-0D"
+        ],
+        [
+          "1-0D"
+        ],
+        [
+          "2-0D",
+          "2-0Dwrong rows or ordering"
+        ],
+        [
+          "3-0D"
+        ],
+        [
+          "4-0D",
+          "4-0Dwrong rows or ordering"
+        ],
+        [
+          "5-0D"
+        ],
+        [
+          "6-0D",
+          "6-0Dmissed mutants"
+        ],
+        [
+          "7-0D",
+          "7-0Dmissed mutants"
+        ]
+      ],
+      "unknown": 0,
+      "wins": [
+        0,
+        1
+      ]
+    },
+    "0-auto-switch": {
+      "calls": 12,
+      "cash": "0.0026416",
+      "count": 3,
+      "seconds": 27.56,
+      "tokens": 3734,
+      "trace": [
+        [
+          "0-0D"
+        ],
+        [
+          "1-0D"
+        ],
+        [
+          "2-0D",
+          "2-0Qwrong rows or ordering"
+        ],
+        [
+          "3-0D"
+        ],
+        [
+          "4-0D",
+          "4-0Qwrong rows or ordering"
+        ],
+        [
+          "5-0D"
+        ],
+        [
+          "6-0D",
+          "6-0Qmissed mutants"
+        ],
+        [
+          "7-0D",
+          "7-0Qmissed mutants"
+        ]
+      ],
+      "unknown": 0,
+      "wins": [
+        0,
+        1,
+        2
+      ]
+    },
+    "1-D-none": {
+      "calls": 8,
+      "cash": "0",
+      "count": 2,
+      "seconds": 55.58,
+      "tokens": 3199,
+      "trace": [
+        [
+          "0-1D"
+        ],
+        [
+          "1-1D"
+        ],
+        [
+          "2-1D"
+        ],
+        [
+          "3-1D"
+        ],
+        [
+          "4-1D"
+        ],
+        [
+          "5-1D"
+        ],
+        [
+          "6-1D"
+        ],
+        [
+          "7-1D"
+        ]
+      ],
+      "unknown": 0,
+      "wins": [
+        1,
+        2
+      ]
+    },
+    "1-D-same": {
+      "calls": 12,
+      "cash": "0",
+      "count": 2,
+      "seconds": 63.8,
+      "tokens": 4374,
+      "trace": [
+        [
+          "0-1D"
+        ],
+        [
+          "1-1D"
+        ],
+        [
+          "2-1D"
+        ],
+        [
+          "3-1D",
+          "3-1Dwrong rows or ordering"
+        ],
+        [
+          "4-1D",
+          "4-1Dunsupported or invalid syntax"
+        ],
+        [
+          "5-1D"
+        ],
+        [
+          "6-1D",
+          "6-1Dmissed mutants"
+        ],
+        [
+          "7-1D",
+          "7-1Dmissed mutants"
+        ]
+      ],
+      "unknown": 0,
+      "wins": [
+        1,
+        2
+      ]
+    },
+    "1-D-switch": {
+      "calls": 12,
+      "cash": "0.0024898",
+      "count": 2,
+      "seconds": 63.51,
+      "tokens": 4625,
+      "trace": [
+        [
+          "0-1D"
+        ],
+        [
+          "1-1D"
+        ],
+        [
+          "2-1D"
+        ],
+        [
+          "3-1D",
+          "3-1Qwrong rows or ordering"
+        ],
+        [
+          "4-1D",
+          "4-1Qunsupported or invalid syntax"
+        ],
+        [
+          "5-1D"
+        ],
+        [
+          "6-1D",
+          "6-1Qmissed mutants"
+        ],
+        [
+          "7-1D",
+          "7-1Qmissed mutants"
+        ]
+      ],
+      "unknown": 0,
+      "wins": [
+        1,
+        2
+      ]
+    },
+    "1-Q-none": {
+      "calls": 8,
+      "cash": "0.0062375",
+      "count": 3,
+      "seconds": 39.83,
+      "tokens": 3301,
+      "trace": [
+        [
+          "0-1Q"
+        ],
+        [
+          "1-1Q"
+        ],
+        [
+          "2-1Q"
+        ],
+        [
+          "3-1Q"
+        ],
+        [
+          "4-1Q"
+        ],
+        [
+          "5-1Q"
+        ],
+        [
+          "6-1Q"
+        ],
+        [
+          "7-1Q"
+        ]
+      ],
+      "unknown": 0,
+      "wins": [
+        0,
+        2,
+        3
+      ]
+    },
+    "1-Q-same": {
+      "calls": 12,
+      "cash": "0.0082183",
+      "count": 3,
+      "seconds": 46.18,
+      "tokens": 4523,
+      "trace": [
+        [
+          "0-1Q"
+        ],
+        [
+          "1-1Q",
+          "1-1Qunsupported or invalid syntax"
+        ],
+        [
+          "2-1Q"
+        ],
+        [
+          "3-1Q"
+        ],
+        [
+          "4-1Q",
+          "4-1Qunsupported or invalid syntax"
+        ],
+        [
+          "5-1Q"
+        ],
+        [
+          "6-1Q",
+          "6-1Qinvalid input"
+        ],
+        [
+          "7-1Q",
+          "7-1Qmissed mutants"
+        ]
+      ],
+      "unknown": 0,
+      "wins": [
+        0,
+        2,
+        3
+      ]
+    },
+    "1-Q-switch": {
+      "calls": 12,
+      "cash": "0.0062375",
+      "count": 4,
+      "seconds": 47.3,
+      "tokens": 4376,
+      "trace": [
+        [
+          "0-1Q"
+        ],
+        [
+          "1-1Q",
+          "1-1Dunsupported or invalid syntax"
+        ],
+        [
+          "2-1Q"
+        ],
+        [
+          "3-1Q"
+        ],
+        [
+          "4-1Q",
+          "4-1Dunsupported or invalid syntax"
+        ],
+        [
+          "5-1Q"
+        ],
+        [
+          "6-1Q",
+          "6-1Dinvalid input"
+        ],
+        [
+          "7-1Q",
+          "7-1Dmissed mutants"
+        ]
+      ],
+      "unknown": 0,
+      "wins": [
+        0,
+        2,
+        3,
+        6
+      ]
+    },
+    "1-auto-none": {
+      "calls": 8,
+      "cash": "0",
+      "count": 2,
+      "seconds": 55.58,
+      "tokens": 3199,
+      "trace": [
+        [
+          "0-1D"
+        ],
+        [
+          "1-1D"
+        ],
+        [
+          "2-1D"
+        ],
+        [
+          "3-1D"
+        ],
+        [
+          "4-1D"
+        ],
+        [
+          "5-1D"
+        ],
+        [
+          "6-1D"
+        ],
+        [
+          "7-1D"
+        ]
+      ],
+      "unknown": 0,
+      "wins": [
+        1,
+        2
+      ]
+    },
+    "1-auto-same": {
+      "calls": 12,
+      "cash": "0",
+      "count": 2,
+      "seconds": 63.8,
+      "tokens": 4374,
+      "trace": [
+        [
+          "0-1D"
+        ],
+        [
+          "1-1D"
+        ],
+        [
+          "2-1D"
+        ],
+        [
+          "3-1D",
+          "3-1Dwrong rows or ordering"
+        ],
+        [
+          "4-1D",
+          "4-1Dunsupported or invalid syntax"
+        ],
+        [
+          "5-1D"
+        ],
+        [
+          "6-1D",
+          "6-1Dmissed mutants"
+        ],
+        [
+          "7-1D",
+          "7-1Dmissed mutants"
+        ]
+      ],
+      "unknown": 0,
+      "wins": [
+        1,
+        2
+      ]
+    },
+    "1-auto-switch": {
+      "calls": 12,
+      "cash": "0.0024898",
+      "count": 2,
+      "seconds": 63.51,
+      "tokens": 4625,
+      "trace": [
+        [
+          "0-1D"
+        ],
+        [
+          "1-1D"
+        ],
+        [
+          "2-1D"
+        ],
+        [
+          "3-1D",
+          "3-1Qwrong rows or ordering"
+        ],
+        [
+          "4-1D",
+          "4-1Qunsupported or invalid syntax"
+        ],
+        [
+          "5-1D"
+        ],
+        [
+          "6-1D",
+          "6-1Qmissed mutants"
+        ],
+        [
+          "7-1D",
+          "7-1Qmissed mutants"
+        ]
+      ],
+      "unknown": 0,
+      "wins": [
+        1,
+        2
+      ]
+    }
+  },
+  "receipts": {
+    "0-0D": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": true,
+      "prompt": "f6ea908ddc81c75aeea240b04fd8e7b184d9937189be5fe7dac1c08f39fff7ff",
+      "public": "pass",
+      "seconds": 2.02,
+      "sha": "96d5f2bc2634529d51fe37f7733428dcbf6c5cedc115a5beccf8bea6ef7432d1",
+      "tokens": 266
+    },
+    "0-0Q": {
+      "cash": "0.0004632",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": false,
+      "prompt": "f6ea908ddc81c75aeea240b04fd8e7b184d9937189be5fe7dac1c08f39fff7ff",
+      "public": "pass",
+      "seconds": 1.81,
+      "sha": "01c85202b158cc559712bb45bbe371379181b951bf45ffc2e4aeca71bf7cf3be",
+      "tokens": 275
+    },
+    "0-1D": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": false,
+      "prompt": "ba1d36a17385280027d277b2d37ee46f69a1eba82a00f8089702e088dcac3e6e",
+      "public": "pass",
+      "seconds": 12.09,
+      "sha": "9fdbe0b4e99bf934a962dbb184a81d283d629599a75a709448822b2d9cd3b9ff",
+      "tokens": 352
+    },
+    "0-1Q": {
+      "cash": "0.0006147",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": true,
+      "prompt": "ba1d36a17385280027d277b2d37ee46f69a1eba82a00f8089702e088dcac3e6e",
+      "public": "pass",
+      "seconds": 1.99,
+      "sha": "d5fed14bfefbd933b3bb361c4cc13ee4cd73aeda51dfc7ae0bd155ac61593427",
+      "tokens": 348
+    },
+    "1-0D": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": true,
+      "prompt": "0ba79103c60c75f2c96308f4a078cabf62c8a90fdc0ec2b24429bdc02bdeea3a",
+      "public": "pass",
+      "seconds": 2.14,
+      "sha": "c5a601101cb2a8c0a091db5d831e7dcd9b6d89ad6adf13d16abf12019bdd5b55",
+      "tokens": 267
+    },
+    "1-0Q": {
+      "cash": "0.0005589",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": true,
+      "prompt": "0ba79103c60c75f2c96308f4a078cabf62c8a90fdc0ec2b24429bdc02bdeea3a",
+      "public": "pass",
+      "seconds": 1.88,
+      "sha": "2d247e16a498459b5e5edd921f7ba417c302788f1e8eb6467905c710b3716545",
+      "tokens": 321
+    },
+    "1-1D": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": true,
+      "prompt": "05e43070b37cd7a90d475aacb178018ca906835c678a7024e834c24730357b26",
+      "public": "pass",
+      "seconds": 2.12,
+      "sha": "dc170f633d4e624ab266efdefb590122e607b4d3d4465d5b4313bf5f7605a575",
+      "tokens": 290
+    },
+    "1-1Dunsupported or invalid syntax": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": false,
+      "prompt": "ce015dff18ea798b2d943900d6cc9fd7463b7288c5fd1db55dec9f34a29aa3b6",
+      "public": "pass",
+      "seconds": 2.19,
+      "sha": "be945f4ca09fba876e13802d3da807beb8bbecbe88549dbb09bc6ee5570a8a1f",
+      "tokens": 335
+    },
+    "1-1Q": {
+      "cash": "0.0005514",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": false,
+      "prompt": "05e43070b37cd7a90d475aacb178018ca906835c678a7024e834c24730357b26",
+      "public": "unsupported or invalid syntax",
+      "seconds": 2.2,
+      "sha": "ef15245f9a85edf856700826c44e0a236c77a0519d23b79ae8ddd4a04393f3ef",
+      "tokens": 333
+    },
+    "1-1Qunsupported or invalid syntax": {
+      "cash": "0.0005634",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": false,
+      "prompt": "ce015dff18ea798b2d943900d6cc9fd7463b7288c5fd1db55dec9f34a29aa3b6",
+      "public": "unsupported or invalid syntax",
+      "seconds": 1.69,
+      "sha": "ef15245f9a85edf856700826c44e0a236c77a0519d23b79ae8ddd4a04393f3ef",
+      "tokens": 348
+    },
+    "2-0D": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": false,
+      "prompt": "1fe97a486520077b0f77cf4af60bebb63ec9cb737a407d87318bd90d8c6c0b8e",
+      "public": "wrong rows or ordering",
+      "seconds": 3.33,
+      "sha": "74e47fff206711c150202d2543a63c7038b129818752cbbf41a08122c838a188",
+      "tokens": 384
+    },
+    "2-0Dwrong rows or ordering": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": false,
+      "prompt": "19642e0a10af44d10a6ac263ad740a92f2682039735b82a4a37457e0e7c62818",
+      "public": "wrong rows or ordering",
+      "seconds": 3.7,
+      "sha": "90d93f31a088ed8d076d1e7c43a9a57accd83e6310ebb2d05c8a5a81173561f2",
+      "tokens": 402
+    },
+    "2-0Q": {
+      "cash": "0.001472",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": true,
+      "prompt": "1fe97a486520077b0f77cf4af60bebb63ec9cb737a407d87318bd90d8c6c0b8e",
+      "public": "pass",
+      "seconds": 4.34,
+      "sha": "3467e7ba759932c2b430c42ef818ba6c37b1a4a2646cb05de2cf509d0f4e0316",
+      "tokens": 662
+    },
+    "2-0Qwrong rows or ordering": {
+      "cash": "0.0010736",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": true,
+      "prompt": "19642e0a10af44d10a6ac263ad740a92f2682039735b82a4a37457e0e7c62818",
+      "public": "pass",
+      "seconds": 3.23,
+      "sha": "ce1c38596b7918639aeb4ddf8930814afbab9871748dd445b03ff6263dde2fb9",
+      "tokens": 525
+    },
+    "2-1D": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": true,
+      "prompt": "b2493f2afe6a4bde4199c23ff5f261f3c5d28a481bc1d24285231a1a84c219cb",
+      "public": "pass",
+      "seconds": 5.62,
+      "sha": "e2bb0872a093bc6d11974c1d70bc34d278d1643d34e709c2d48cefc6e474ec65",
+      "tokens": 656
+    },
+    "2-1Q": {
+      "cash": "0.0015206",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": true,
+      "prompt": "b2493f2afe6a4bde4199c23ff5f261f3c5d28a481bc1d24285231a1a84c219cb",
+      "public": "pass",
+      "seconds": 3.92,
+      "sha": "b3f7965bd29ae41c292de8ca46fbd5ef88ccbf44d22a53b8ab61352bc2d049ee",
+      "tokens": 699
+    },
+    "3-0D": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": false,
+      "prompt": "6e090a06770f154800afffa76dac518c21be2e0309c1f83849995d69dc5b7f1e",
+      "public": "pass",
+      "seconds": 3.01,
+      "sha": "0d1afdc6c1531fb95cdb4e4757f2239ab08ab1f94843f22603c6ac4734f1ae1b",
+      "tokens": 398
+    },
+    "3-0Q": {
+      "cash": "0.0009999",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": true,
+      "prompt": "6e090a06770f154800afffa76dac518c21be2e0309c1f83849995d69dc5b7f1e",
+      "public": "pass",
+      "seconds": 2.83,
+      "sha": "7ddd4324c2ab3505f056efe938729221139eec72b08647e514ffd3fba47b514c",
+      "tokens": 497
+    },
+    "3-1D": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": false,
+      "prompt": "c1c2185c9559b6420b0b11d0a93d359dac7a1c2794ce6f228dee7096b8f9bfe8",
+      "public": "wrong rows or ordering",
+      "seconds": 3.95,
+      "sha": "0b71091ec351913c0a3a705d0eecf0863d2f5965220df6fab3f75019dec8ecf4",
+      "tokens": 509
+    },
+    "3-1Dwrong rows or ordering": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": false,
+      "prompt": "d8467c7cb27ed9ca33e1dee79227c4c8997f753df4d120529028633e3935aef5",
+      "public": "wrong rows or ordering",
+      "seconds": 3.03,
+      "sha": "f49979f8f167ed8096b5d7934d24738663fb37d513ece024bc8a6c9d52e60b94",
+      "tokens": 435
+    },
+    "3-1Q": {
+      "cash": "0.0011387",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": true,
+      "prompt": "c1c2185c9559b6420b0b11d0a93d359dac7a1c2794ce6f228dee7096b8f9bfe8",
+      "public": "pass",
+      "seconds": 3.27,
+      "sha": "3aa5a28eb9e2a1b4f894b0b673ac3bab8610d171cba1a062753dda35a47023a3",
+      "tokens": 566
+    },
+    "3-1Qwrong rows or ordering": {
+      "cash": "0.0010724",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": false,
+      "prompt": "d8467c7cb27ed9ca33e1dee79227c4c8997f753df4d120529028633e3935aef5",
+      "public": "unsupported or invalid syntax",
+      "seconds": 3.3,
+      "sha": "0968866cf93dfe3960706b768a2fe8e180522ec5b14ca9775b2b5ec68997d50e",
+      "tokens": 552
+    },
+    "4-0D": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": false,
+      "prompt": "ddd45d30130fec908f4b8210d2c62ba5b07f1440a04139efe04e3cc27b1551e5",
+      "public": "wrong rows or ordering",
+      "seconds": 3.66,
+      "sha": "1bc563a92c68387a2176a8ae618c06a36d5e6c60d306d3774f41f9f79609c68e",
+      "tokens": 404
+    },
+    "4-0Dunsupported or invalid syntax": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": false,
+      "prompt": "5f745519d6bc58389005aefd20373709c4fa5a9a40b1f598b615961269d6dcb1",
+      "public": "unsupported or invalid syntax",
+      "seconds": 3.12,
+      "sha": "2dabe802d4a3fe2bc5b5ebf42d137de0658b518d418244095bf106011908aa06",
+      "tokens": 407
+    },
+    "4-0Dwrong rows or ordering": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": false,
+      "prompt": "64f17b92ac0628ddc86066defe0e2fc5a92aee88f69108865c29e5639051109e",
+      "public": "wrong rows or ordering",
+      "seconds": 4.2,
+      "sha": "86f29f307685ebb30d831a3496c92cac957af18a95b05c43e21bc55aa14fa1eb",
+      "tokens": 509
+    },
+    "4-0Q": {
+      "cash": "0.001161",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": false,
+      "prompt": "ddd45d30130fec908f4b8210d2c62ba5b07f1440a04139efe04e3cc27b1551e5",
+      "public": "unsupported or invalid syntax",
+      "seconds": 3.61,
+      "sha": "fd0ae85e04edbc9f8f6ba38fa9ad628c9bcdde8bccdf6ba7d4e7e9e18dadd9d6",
+      "tokens": 544
+    },
+    "4-0Qunsupported or invalid syntax": {
+      "cash": "0.0010218",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": false,
+      "prompt": "5f745519d6bc58389005aefd20373709c4fa5a9a40b1f598b615961269d6dcb1",
+      "public": "unsupported or invalid syntax",
+      "seconds": 2.94,
+      "sha": "f8e8c2c32b4faf41f7d2c5cd75e6f7f36ca0a8eec5162b10dff130db4844a1c0",
+      "tokens": 503
+    },
+    "4-0Qwrong rows or ordering": {
+      "cash": "0.0011784",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": false,
+      "prompt": "64f17b92ac0628ddc86066defe0e2fc5a92aee88f69108865c29e5639051109e",
+      "public": "wrong rows or ordering",
+      "seconds": 3.67,
+      "sha": "28ea97061afaecb446211a5dde7f2fbc0da861006d949b1835ec1aad9ef9c108",
+      "tokens": 561
+    },
+    "4-1D": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": false,
+      "prompt": "276a809e57b4df673122db0960b20fddbb8a7fdb9d1871f47495d87536c840b7",
+      "public": "unsupported or invalid syntax",
+      "seconds": 2.81,
+      "sha": "310a16b005e430e5258de9a6b74cf54fd2545d6fa3e5223d5c8466a1ef31ee7b",
+      "tokens": 382
+    },
+    "4-1Dunsupported or invalid syntax": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": false,
+      "prompt": "c0e4eb671a28afd112037e013269d6ca0e9a577a5ef0d9e1bea25ea35eda68d3",
+      "public": "unsupported or invalid syntax",
+      "seconds": 3.2,
+      "sha": "f661cda5fff70e2b23e16b713add66cbdce5f67ea8058a180a6ee5cca5d6ad6c",
+      "tokens": 400
+    },
+    "4-1Q": {
+      "cash": "0.0010722",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": false,
+      "prompt": "276a809e57b4df673122db0960b20fddbb8a7fdb9d1871f47495d87536c840b7",
+      "public": "unsupported or invalid syntax",
+      "seconds": 3.36,
+      "sha": "714cae0baa534fa2c6b361048a066e149bc75514eb6a9c43ebd33eecb42a4522",
+      "tokens": 528
+    },
+    "4-1Qunsupported or invalid syntax": {
+      "cash": "0.0010005",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": false,
+      "prompt": "c0e4eb671a28afd112037e013269d6ca0e9a577a5ef0d9e1bea25ea35eda68d3",
+      "public": "unsupported or invalid syntax",
+      "seconds": 2.95,
+      "sha": "650f6a42a9efad47802b08a8121fcb7bff5aecca7ea0ecc3e3923e5404cbf27e",
+      "tokens": 512
+    },
+    "5-0D": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": false,
+      "prompt": "1c13bbec61e7a08e28264571c38f7980cf44f472408579b3d0a1a4017efb8f4e",
+      "public": "pass",
+      "seconds": 2.59,
+      "sha": "aa3e050240f1baba6ab2dc2f7229acd3caf0cb9fbe857c498d936bb17b5168b6",
+      "tokens": 348
+    },
+    "5-0Q": {
+      "cash": "0.005668",
+      "finish": "length",
+      "model": "qwen3.8-flash",
+      "ok": false,
+      "prompt": "1c13bbec61e7a08e28264571c38f7980cf44f472408579b3d0a1a4017efb8f4e",
+      "public": "missing",
+      "seconds": 21.66,
+      "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tokens": 2221
+    },
+    "5-1D": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": false,
+      "prompt": "9b9e76f76d388ef3e2b36449ca1d9e1d04804a8e56be6e4ea46663a25f2232f7",
+      "public": "pass",
+      "seconds": 6.44,
+      "sha": "8f4c376ac80f09ecc0a7a94c21efe96d8a03d5c84f340e714fc65dd3192f014c",
+      "tokens": 691
+    },
+    "5-1Q": {
+      "cash": "0.0009519",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": false,
+      "prompt": "9b9e76f76d388ef3e2b36449ca1d9e1d04804a8e56be6e4ea46663a25f2232f7",
+      "public": "pass",
+      "seconds": 2.72,
+      "sha": "e28e07edd880bcedf7bb8851c082124f6797136247bfb257e388ad25dabd9a55",
+      "tokens": 494
+    },
+    "6-0D": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": false,
+      "prompt": "1c6ecd362b57e5c7979102d1ed74d948fbe0beeeab9e04caff91b255ca683b5a",
+      "public": "missed mutants",
+      "seconds": 0.86,
+      "sha": "7e81474655473ee0464a20651d1bac2c9fa97f3f18ca9967f197f5e8d70471e3",
+      "tokens": 120
+    },
+    "6-0Dinvalid input": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": false,
+      "prompt": "8bff0dcdff74739f66f88030e3844472170987e2f5f429000f0ddd8dd09fbcd5",
+      "public": "missed mutants",
+      "seconds": 0.97,
+      "sha": "e85d7a227d5f0b70c7e88c2ca6b81ebc9cc185a21548e698f54c4d7d7169c0bd",
+      "tokens": 141
+    },
+    "6-0Dmissed mutants": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": false,
+      "prompt": "ae7807645cd9979dfcd977ad0205045beb8679878fbccb76a193812783542095",
+      "public": "missed mutants",
+      "seconds": 36.55,
+      "sha": "035d6788edc668d3c89ad86f502fac12a606ce44249a293b24a57b25526cf4d4",
+      "tokens": 138
+    },
+    "6-0Q": {
+      "cash": "0.0001658",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": false,
+      "prompt": "1c6ecd362b57e5c7979102d1ed74d948fbe0beeeab9e04caff91b255ca683b5a",
+      "public": "invalid input",
+      "seconds": 0.86,
+      "sha": "7326d6e53e93ec13ca381562f5ad239dcf3d6d45b138920c9359f1dc5f0cf62b",
+      "tokens": 136
+    },
+    "6-0Qinvalid input": {
+      "cash": "0.0001762",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": false,
+      "prompt": "8bff0dcdff74739f66f88030e3844472170987e2f5f429000f0ddd8dd09fbcd5",
+      "public": "invalid input",
+      "seconds": 0.89,
+      "sha": "8116024927f57b1f94ca8b4d1e06f4523dee1ac7292eeb7ea7d4650b6bf9cd0e",
+      "tokens": 149
+    },
+    "6-0Qmissed mutants": {
+      "cash": "0.0001762",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": false,
+      "prompt": "ae7807645cd9979dfcd977ad0205045beb8679878fbccb76a193812783542095",
+      "public": "missed mutants",
+      "seconds": 0.92,
+      "sha": "cab6ec0847d7e58b267c7005d23679537bda798c3b93714f0e3d8d7ad779a3ee",
+      "tokens": 149
+    },
+    "6-1D": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": false,
+      "prompt": "05af63139b1f8cb0a38e56a93b94dec8915eb2430eff740aca760d26c69d7f60",
+      "public": "missed mutants",
+      "seconds": 0.91,
+      "sha": "c43ca00acba18a573dfa851e6dfc80de62cf01ff596e99636f0703e1480ecc21",
+      "tokens": 146
+    },
+    "6-1Dinvalid input": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": true,
+      "prompt": "27984adb0aff41c5d226b6e86e0d6187d6de0a49144ed130518e052c2e3b0bae",
+      "public": "pass",
+      "seconds": 1.0,
+      "sha": "3be0f227bcd612c7c87fffcde5c24ca7abac6caf268907ee3ce3ad037a0933d6",
+      "tokens": 155
+    },
+    "6-1Dmissed mutants": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": false,
+      "prompt": "550887491810d61b3241c27737ab35eea2249b2c646bc74db6e572cca63bdc13",
+      "public": "missed mutants",
+      "seconds": 0.91,
+      "sha": "fb672ca66eb27fbc0f2395d17df8a366390d61372040ab328acab14a5181f32f",
+      "tokens": 155
+    },
+    "6-1Q": {
+      "cash": "0.000185",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": false,
+      "prompt": "05af63139b1f8cb0a38e56a93b94dec8915eb2430eff740aca760d26c69d7f60",
+      "public": "invalid input",
+      "seconds": 0.92,
+      "sha": "215fb3f9bb9880fbf4a5d3c251f03b76c1599a241dddbf9d401717e818c88f4e",
+      "tokens": 160
+    },
+    "6-1Qinvalid input": {
+      "cash": "0.0001954",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": false,
+      "prompt": "27984adb0aff41c5d226b6e86e0d6187d6de0a49144ed130518e052c2e3b0bae",
+      "public": "invalid input",
+      "seconds": 0.91,
+      "sha": "215fb3f9bb9880fbf4a5d3c251f03b76c1599a241dddbf9d401717e818c88f4e",
+      "tokens": 173
+    },
+    "6-1Qmissed mutants": {
+      "cash": "0.0001954",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": false,
+      "prompt": "550887491810d61b3241c27737ab35eea2249b2c646bc74db6e572cca63bdc13",
+      "public": "invalid input",
+      "seconds": 0.88,
+      "sha": "215fb3f9bb9880fbf4a5d3c251f03b76c1599a241dddbf9d401717e818c88f4e",
+      "tokens": 173
+    },
+    "7-0D": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": false,
+      "prompt": "254203e341c451b1901c5a3cb2c6a611ec116654debd05e27252119010c7e93a",
+      "public": "missed mutants",
+      "seconds": 1.22,
+      "sha": "d63101ef2e20e569a65b036dca730c71ed852443405b8e905433a6a9d21dfccf",
+      "tokens": 145
+    },
+    "7-0Dmissed mutants": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": false,
+      "prompt": "03f7b1ea861ce043e401cd1cb6d89d93672006ac1bb9bc0b6d9d0d0d5e31bf57",
+      "public": "missed mutants",
+      "seconds": 1.06,
+      "sha": "19a72ba691040f1e2b5bf7f9f771d90ea287d475787f91292f554ac3579cc32d",
+      "tokens": 157
+    },
+    "7-0Q": {
+      "cash": "0.0002192",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": false,
+      "prompt": "254203e341c451b1901c5a3cb2c6a611ec116654debd05e27252119010c7e93a",
+      "public": "missed mutants",
+      "seconds": 1.03,
+      "sha": "b59ff04c259b73e6d71ee38d302f2253b791d22dc88c2d678c25a1baf4d3009e",
+      "tokens": 160
+    },
+    "7-0Qmissed mutants": {
+      "cash": "0.0002134",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": false,
+      "prompt": "03f7b1ea861ce043e401cd1cb6d89d93672006ac1bb9bc0b6d9d0d0d5e31bf57",
+      "public": "missed mutants",
+      "seconds": 0.91,
+      "sha": "25a8c1c6f99cb078ecb5daa460b411700310b8f21e188c91efd8a52004991df2",
+      "tokens": 167
+    },
+    "7-1D": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": false,
+      "prompt": "26c5ae26f7e0b228a0535c13c7c25c1a56a390a82f899ce949aeca5462b70573",
+      "public": "missed mutants",
+      "seconds": 1.05,
+      "sha": "3c0083c934c68276c5d6f72ee986071769536b708cead1d064cb1e07dc6b752b",
+      "tokens": 173
+    },
+    "7-1Dmissed mutants": {
+      "cash": "0",
+      "finish": "stop",
+      "model": "deepseek-v4-flash",
+      "ok": false,
+      "prompt": "ab65ff53676fe215ef16e3cc2d51361661fca53eda4771563d0836585001b685",
+      "public": "missed mutants",
+      "seconds": 1.08,
+      "sha": "19a72ba691040f1e2b5bf7f9f771d90ea287d475787f91292f554ac3579cc32d",
+      "tokens": 185
+    },
+    "7-1Q": {
+      "cash": "0.000203",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": false,
+      "prompt": "26c5ae26f7e0b228a0535c13c7c25c1a56a390a82f899ce949aeca5462b70573",
+      "public": "missed mutants",
+      "seconds": 0.86,
+      "sha": "051adcd98f50f4c4e53ad7346eeebaca668869a16ea8e1a52f3a6e46b70832fd",
+      "tokens": 173
+    },
+    "7-1Qmissed mutants": {
+      "cash": "0.0002215",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": false,
+      "prompt": "ab65ff53676fe215ef16e3cc2d51361661fca53eda4771563d0836585001b685",
+      "public": "missed mutants",
+      "seconds": 0.8,
+      "sha": "4095632deca9fadadc959f480c981d5f9e470f1adf5a7ae56b4947c1b35e32fc",
+      "tokens": 189
+    }
+  },
+  "stopped": {
+    "0-0Q": {
+      "cash": "0.0014586",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": true,
+      "prompt": "f6ea908ddc81c75aeea240b04fd8e7b184d9937189be5fe7dac1c08f39fff7ff",
+      "public": "pass",
+      "seconds": 4.7,
+      "sha": "7b936cf1312ae36b29a4906719dc3d4e889341d0f10f60c5a85236206f52e550",
+      "tokens": 669
+    },
+    "0-1Q": {
+      "cash": "0.0038808",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": true,
+      "prompt": "ba1d36a17385280027d277b2d37ee46f69a1eba82a00f8089702e088dcac3e6e",
+      "public": "pass",
+      "seconds": 13.91,
+      "sha": "f250191d338614a66b46de56e14a97ed14ddc586211356d661699400c82c9bee",
+      "tokens": 1583
+    },
+    "1-0Q": {
+      "cash": "0.0028881",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": true,
+      "prompt": "0ba79103c60c75f2c96308f4a078cabf62c8a90fdc0ec2b24429bdc02bdeea3a",
+      "public": "pass",
+      "seconds": 9.45,
+      "sha": "5731bcc2425f02b04c82c68ff8c0b93393fd307bc3a58e70798102ce3e94480b",
+      "tokens": 1209
+    },
+    "1-1Q": {
+      "cash": "0.0053592",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": true,
+      "prompt": "05e43070b37cd7a90d475aacb178018ca906835c678a7024e834c24730357b26",
+      "public": "pass",
+      "seconds": 17.34,
+      "sha": "409280fefab87c09a4ceeb9b72198dad36e657b6baba87f87e93422ab69750d9",
+      "tokens": 2139
+    },
+    "2-0Q": {
+      "cash": "0.0035042",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": true,
+      "prompt": "1fe97a486520077b0f77cf4af60bebb63ec9cb737a407d87318bd90d8c6c0b8e",
+      "public": "pass",
+      "seconds": 12.09,
+      "sha": "eaa52f510cc761474d6a50775b5fa2923e9479c4309495760f8fd40f31a14e29",
+      "tokens": 1440
+    },
+    "2-1Q": {
+      "cash": "0.0110183",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": true,
+      "prompt": "b2493f2afe6a4bde4199c23ff5f261f3c5d28a481bc1d24285231a1a84c219cb",
+      "public": "pass",
+      "seconds": 38.5,
+      "sha": "ce171b34c4df916edc9c1a0352eaaa64d93db367d0c7fc2c4d880a0adbeda5eb",
+      "tokens": 4242
+    },
+    "3-0Q": {
+      "cash": null,
+      "error": "ValueError",
+      "model": "qwen3.8-flash",
+      "ok": false,
+      "prompt": "6e090a06770f154800afffa76dac518c21be2e0309c1f83849995d69dc5b7f1e",
+      "public": "missing",
+      "seconds": 75.05,
+      "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tokens": null
+    },
+    "3-1Q": {
+      "cash": "0.015923",
+      "finish": "stop",
+      "model": "qwen3.8-flash",
+      "ok": true,
+      "prompt": "c1c2185c9559b6420b0b11d0a93d359dac7a1c2794ce6f228dee7096b8f9bfe8",
+      "public": "pass",
+      "seconds": 56.86,
+      "sha": "b4aca49d8226b5acb3a1f0c858bc553043bea127d642e342e3b101ab480bc933",
+      "tokens": 6067
+    }
+  }
+}

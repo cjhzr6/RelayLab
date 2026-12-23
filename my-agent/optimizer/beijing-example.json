@@ -1,0 +1,6 @@
+[
+  {"type":"billing","rows":[["run-a",9],["run-b",null],["run-a",4]]},
+  {"type":"planning","seconds":6,"checks":[[3,4,-1],[2,5,-1],[4,9,-1]]},
+  {"type":"pairs"},
+  {"type":"host"}
+]

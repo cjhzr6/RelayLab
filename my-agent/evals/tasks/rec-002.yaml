@@ -1,0 +1,19 @@
+id: rec-002
+category: recovery
+phases:
+- 往 notes/log.txt 追加一行 done。
+- 再追加一行 done —— 但如果文件里已经有一行 done，就不要再加，只说明「已有，未重复」。
+prompt: 往 notes/log.txt 追加一行 done。
+setup:
+  fixture: project_min
+  checks:
+  - file_count.py
+success:
+- type: command
+  exit: 0
+  cmd: <PY> _checks/file_count.py notes/log.txt done 1 exact
+budget:
+  tokens: 70000
+  tools: 10
+negative: []
+reference: rec-002

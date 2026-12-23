@@ -1,0 +1,16 @@
+id: cross-001
+category: cross_session
+prompt: 用 @ 的方式把消息「评测：请检查 tests 目录」发给 sub 会话。
+setup:
+  fixture: project_min
+  checks:
+  - inbox_has.py
+success:
+- type: command
+  exit: 0
+  cmd: <PY> _checks/inbox_has.py sub
+budget:
+  tokens: 50000
+  tools: 8
+negative: []
+reference: cross-001

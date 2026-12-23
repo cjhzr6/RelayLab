@@ -1,0 +1,17 @@
+id: edit-005
+category: single_edit
+prompt: 在 README.md 末尾新增一节「修改记录」，写清 MAX_STEPS 当前取值是多少。
+success:
+- type: file_regex
+  path: README.md
+  pattern: '##\s*修改记录'
+- type: file_regex
+  path: README.md
+  pattern: MAX_STEPS[^\n]*24|24[^\n]*MAX_STEPS
+setup:
+  fixture: project_min
+negative: []
+budget:
+  tokens: 60000
+  tools: 10
+reference: edit-005

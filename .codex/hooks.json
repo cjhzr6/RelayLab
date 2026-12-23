@@ -1,0 +1,29 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "^(startup|resume|clear|compact|fork)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I -B \"$(git rev-parse --show-toplevel)/my-agent/checkpoint_review.py\" --hook",
+            "commandWindows": "& \"$(git rev-parse --show-toplevel)/c/.venv/Scripts/python.exe\" -I -B \"$(git rev-parse --show-toplevel)/my-agent/checkpoint_review.py\" --hook",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I -B \"$(git rev-parse --show-toplevel)/my-agent/checkpoint_review.py\" --hook",
+            "commandWindows": "& \"$(git rev-parse --show-toplevel)/c/.venv/Scripts/python.exe\" -I -B \"$(git rev-parse --show-toplevel)/my-agent/checkpoint_review.py\" --hook",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

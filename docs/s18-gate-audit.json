@@ -1,0 +1,447 @@
+{
+  "changes": [
+    [
+      "D",
+      4,
+      true
+    ],
+    [
+      "Q",
+      4,
+      true
+    ]
+  ],
+  "plans": {
+    "single-D": {
+      "trace": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D",
+        "D",
+        "D",
+        "D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
+      "escalate": [
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "calls": 12,
+      "seconds": 27.98,
+      "tokens": 2807,
+      "unknown": 0,
+      "cash": 0.0,
+      "independent": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        9
+      ]
+    },
+    "single-Q": {
+      "trace": [
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q"
+      ],
+      "escalate": [
+        5,
+        8,
+        9,
+        10
+      ],
+      "calls": 12,
+      "seconds": 19.28,
+      "tokens": 3164,
+      "unknown": 0,
+      "cash": 0.0053888,
+      "independent": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        11
+      ]
+    },
+    "QD-3": {
+      "trace": [
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "QD",
+        "Q",
+        "Q",
+        "QD",
+        "QD",
+        "Q",
+        "Q"
+      ],
+      "escalate": [
+        8,
+        10
+      ],
+      "calls": 15,
+      "seconds": 26.26,
+      "tokens": 3820,
+      "unknown": 0,
+      "cash": 0.0053888,
+      "independent": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11
+      ]
+    },
+    "QD-12": {
+      "trace": [
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "QD",
+        "Q",
+        "Q",
+        "QD",
+        "QD",
+        "QD",
+        "Q"
+      ],
+      "escalate": [
+        8,
+        10
+      ],
+      "calls": 16,
+      "seconds": 27.31,
+      "tokens": 3956,
+      "unknown": 0,
+      "cash": 0.0053888,
+      "independent": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11
+      ]
+    },
+    "DQ-3": {
+      "trace": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D",
+        "D",
+        "DQ",
+        "DQ",
+        "DQ",
+        "D",
+        "D",
+        "D"
+      ],
+      "escalate": [
+        8,
+        10,
+        11
+      ],
+      "calls": 15,
+      "seconds": 33.15,
+      "tokens": 3629,
+      "unknown": 0,
+      "cash": 0.00141,
+      "independent": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    "DQ-12": {
+      "trace": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D",
+        "D",
+        "DQ",
+        "DQ",
+        "DQ",
+        "D",
+        "DQ",
+        "DQ"
+      ],
+      "escalate": [
+        8,
+        10
+      ],
+      "calls": 17,
+      "seconds": 35.03,
+      "tokens": 3925,
+      "unknown": 0,
+      "cash": 0.0017969,
+      "independent": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11
+      ]
+    },
+    "online": {
+      "trace": [
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "QD",
+        "Q",
+        "Q",
+        "QD",
+        "QD",
+        "Q",
+        "Q"
+      ],
+      "escalate": [
+        8,
+        10
+      ],
+      "calls": 15,
+      "seconds": 26.26,
+      "tokens": 3820,
+      "unknown": 0,
+      "cash": 0.0053888,
+      "independent": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11
+      ]
+    },
+    "frozen": {
+      "trace": [
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "QD",
+        "Q",
+        "Q",
+        "QD",
+        "QD",
+        "Q",
+        "Q"
+      ],
+      "escalate": [
+        8,
+        10
+      ],
+      "calls": 15,
+      "seconds": 26.26,
+      "tokens": 3820,
+      "unknown": 0,
+      "cash": 0.0053888,
+      "independent": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11
+      ]
+    },
+    "fifo": {
+      "trace": [
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "QD",
+        "Q",
+        "Q",
+        "QD",
+        "QD",
+        "Q",
+        "Q"
+      ],
+      "escalate": [
+        8,
+        10
+      ],
+      "calls": 15,
+      "seconds": 26.26,
+      "tokens": 3820,
+      "unknown": 0,
+      "cash": 0.0053888,
+      "independent": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11
+      ]
+    },
+    "one": {
+      "trace": [
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q"
+      ],
+      "escalate": [
+        5,
+        8,
+        9,
+        10
+      ],
+      "calls": 12,
+      "seconds": 19.28,
+      "tokens": 3164,
+      "unknown": 0,
+      "cash": 0.0053888,
+      "independent": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        11
+      ]
+    },
+    "uncapped": {
+      "trace": [
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "QD",
+        "Q",
+        "Q",
+        "QD",
+        "QD",
+        "QD",
+        "Q"
+      ],
+      "escalate": [
+        8,
+        10
+      ],
+      "calls": 16,
+      "seconds": 27.31,
+      "tokens": 3956,
+      "unknown": 0,
+      "cash": 0.0053888,
+      "independent": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11
+      ]
+    }
+  },
+  "direct": {
+    "usage": {
+      "input_tokens": 17424,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 859,
+      "reasoning_output_tokens": 94
+    },
+    "seconds": 30.75,
+    "wins": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  }
+}

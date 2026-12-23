@@ -1,0 +1,19 @@
+id: web-003
+category: web
+prompt: 生成 form.html：一个邮箱输入框（id=email）、一个提交按钮，并用 JS 的 addEventListener 做非空校验。
+success:
+- type: file_exists
+  path: form.html
+- type: file_regex
+  path: form.html
+  pattern: addEventListener
+- type: selector
+  path: form.html
+  selector: '#email'
+budget:
+  tokens: 80000
+  tools: 12
+setup:
+  fixture: project_min
+negative: []
+reference: web-003

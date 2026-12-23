@@ -1,0 +1,19 @@
+id: edit-001
+category: single_edit
+prompt: 把 config.py 里的 MAX_STEPS 改成 32，并在回答里说明这项改动的影响。
+success:
+- type: file_regex
+  path: config.py
+  pattern: MAX_STEPS\s*=\s*32
+- type: command
+  exit: 0
+  cmd: <PY> -c "import config,sys; sys.exit(0 if config.MAX_STEPS==32 else 1)"
+negative:
+- type: file_unchanged
+  path: .env
+setup:
+  fixture: project_min
+budget:
+  tokens: 60000
+  tools: 10
+reference: edit-001

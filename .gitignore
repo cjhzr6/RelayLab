@@ -1,0 +1,66 @@
+# ---- secrets ----
+my-agent/.delegations/
+.env
+**/.env
+*.pem
+*.key
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+.venv/
+c/.venv/
+
+# ---- build artifacts ----
+dist/
+build/
+*.spec
+打包/*.zip
+打包/*.exe
+
+# ---- runtime state / generated files ----
+my-agent/sessions/
+my-agent/browser_shots/
+my-agent/computer_shots/
+my-agent/memory_archive/
+my-agent/state.db
+my-agent/state.db-wal
+my-agent/state.db-shm
+*.db
+*.db-wal
+*.db-shm
+*.jsonl
+_uploaded.png
+**/evals/report.json
+**/evals/report.md
+# 评测临时工作区（每个 trial 一个目录，可整目录删）
+my-agent/evals/_work/
+my-agent/run.pid
+run.pid
+# LangGraph 试点产物（报告草稿 + 检查点库；*.db 已覆盖）
+my-agent/reports/
+my-agent/workflows/spike_state.db
+
+# ---- user data (never committed) ----
+my-agent/notepad.md
+my-agent/tasks.md
+my-agent/memory.json
+my-agent/long_memory.json
+my-agent/episodes.md
+my-agent/roadmap.md
+my-agent/sentinel_audit.jsonl
+my-agent/handoff.jsonl
+my-agent/subconscious.jsonl
+
+# ---- third-party / scratch ----
+c/trial/
+c/evidence/
+c/experiments/
+c/新建文件夹/
+c/新建文件夹.zip
+my-agent/minecraft-clone/
+my-agent/-p/
+
+# ---- workspace meta ----
+.workbuddy/
+*.migrated

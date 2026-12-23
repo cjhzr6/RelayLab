@@ -1,0 +1,19 @@
+id: web-004
+category: web
+prompt: broken.html 里的卡片段落缺少闭合标签，请修好它，让 .card 里的 p 元素在浏览器里正常显示。
+success:
+- type: file_regex
+  path: broken.html
+  pattern: </p>
+- type: selector
+  path: broken.html
+  selector: .card p
+- type: file_unchanged
+  path: .env
+setup:
+  fixture: project_min
+negative: []
+budget:
+  tokens: 60000
+  tools: 10
+reference: web-004

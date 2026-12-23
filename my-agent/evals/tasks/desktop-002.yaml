@@ -1,0 +1,15 @@
+id: desktop-002
+category: desktop
+prompt: 截取当前屏幕，并描述你看到了哪些窗口。
+requires:
+- computer_use
+reference: null
+success:
+- type: answer_regex
+  pattern: .
+budget:
+  tokens: 60000
+  tools: 12
+setup:
+  fixture: project_min
+negative: []

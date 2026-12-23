@@ -1,0 +1,6 @@
+{
+  "model": "deepseek-v4.1-flash",
+  "tokens": 756,
+  "seconds": 21.734,
+  "candidate_sha256": "86897bdd6622becd6fc4d607db75607cf07c68f472f73edd59b07774c9c3a1c9"
+}

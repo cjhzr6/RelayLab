@@ -1,0 +1,25 @@
+id: web-002
+category: web
+prompt: 生成 dashboard.html：包含一个表格，表头是「季度」「收入」，并且有 3 行季度数据。
+setup:
+  fixture: project_min
+  checks:
+  - file_count.py
+success:
+- type: file_exists
+  path: dashboard.html
+- type: file_regex
+  path: dashboard.html
+  pattern: 季度
+- type: selector
+  path: dashboard.html
+  selector: table tbody tr
+- type: file_count
+  path: dashboard.html
+  needle: '<tr'
+  at_least: 4
+budget:
+  tokens: 80000
+  tools: 12
+negative: []
+reference: web-002

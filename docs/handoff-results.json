@@ -1,0 +1,119 @@
+{
+  "summary": {
+    "pairs": [
+      1,
+      0,
+      2,
+      1,
+      0
+    ],
+    "direct": {
+      "passed": 1,
+      "token_total": 920,
+      "interval": [
+        0.045586062644636216,
+        0.6993639475573634
+      ]
+    },
+    "guided": {
+      "passed": 3,
+      "token_total": 998,
+      "interval": [
+        0.3006360524426366,
+        0.9544139373553637
+      ]
+    }
+  },
+  "tasks": {
+    "pairs": {
+      "direct": {
+        "tokens": 190,
+        "model": "deepseek-v4-flash",
+        "failed": [],
+        "checks": 4,
+        "fenced": false,
+        "source": "def pairs(rows):\n    tt = tl = tr = ff = inv = 0\n    for a, b in rows:\n        if not (isinstance(a, bool) and isinstance(b, bool)):\n            inv += 1\n        elif a and b:\n            tt += 1\n        elif a and not b:\n            tl += 1\n        elif not a and b:\n            tr += 1\n        else:\n            ff += 1\n    return (tt, tl, tr, ff, inv)",
+        "sha256": "06647e276fb71fa81537b5fd49a0178a7b4649566846b16f7975182d325dbb9d"
+      },
+      "guided": {
+        "tokens": 190,
+        "model": "deepseek-v4-flash",
+        "failed": [],
+        "checks": 4,
+        "fenced": false,
+        "source": "def pairs(rows):\n    counts = [0] * 5\n    for left, right in rows:\n        if type(left) is bool and type(right) is bool:\n            counts[2 * (not left) + (not right)] += 1\n        else:\n            counts[4] += 1\n    return tuple(counts)",
+        "sha256": "f8d2d30c912cdd71e4dad018420f71c84598a4c67c43dc7061e5fb53a036ce24"
+      }
+    },
+    "usage": {
+      "direct": {
+        "tokens": 148,
+        "model": "deepseek-v4-flash",
+        "failed": [
+          2
+        ],
+        "checks": 9,
+        "fenced": false,
+        "source": "def usage(rows):\n    last = {}\n    for job_id, tokens in rows:\n        if not isinstance(tokens, int) or isinstance(tokens, bool) or tokens < 0:\n            return None\n        last[job_id] = tokens\n    return sum(last.values()) if last else 0",
+        "sha256": "36f60964be738106ffaac2f145bc1d221a892eae96785678573af15525301efd"
+      },
+      "guided": {
+        "tokens": 171,
+        "model": "deepseek-v4-flash",
+        "failed": [],
+        "checks": 9,
+        "fenced": true,
+        "source": "```python\ndef usage(rows):\n    latest = dict(rows)\n    if not latest:\n        return 0\n    for val in latest.values():\n        if not isinstance(val, int) or isinstance(val, bool) or val < 0:\n            return None\n    return sum(latest.values())\n```",
+        "sha256": "74ea57f5f22e6d6b3310c20aa0b10be205d9e340af9c970ec008ae86de5860d5"
+      }
+    },
+    "fresh": {
+      "direct": {
+        "tokens": 199,
+        "model": "deepseek-v4-flash",
+        "failed": [
+          6
+        ],
+        "checks": 7,
+        "fenced": false,
+        "source": "def fresh(rows):\n    latest = {}\n    blocked = set()\n    seen_rev = None\n    for task, rev, verdict in rows:\n        if rev != seen_rev:\n            seen_rev = rev\n            latest.clear()\n            blocked.clear()\n        if verdict == 'pass':\n            if task not in blocked:\n                latest[task] = rev\n        else:\n            blocked.add(task)\n            latest.pop(task, None)\n    return set(latest.keys())",
+        "sha256": "83408f75b050c631ed0e0df39e31412ba7a32ace7022b174855d446b966c39ad"
+      },
+      "guided": {
+        "tokens": 225,
+        "model": "deepseek-v4-flash",
+        "failed": [],
+        "checks": 7,
+        "fenced": true,
+        "source": "```python\ndef fresh(rows):\n    tasks = {}\n    for task, revision, verdict in rows:\n        if task not in tasks or tasks[task][0] != revision:\n            tasks[task] = (revision, True)\n        if verdict != 'pass':\n            tasks[task] = (tasks[task][0], False)\n    return {task for task, (rev, all_pass) in tasks.items() if all_pass}\n```",
+        "sha256": "53df6658412b235b27be92772ce29ea6f9176e8cc3f42955fcb4daa20eb928e3"
+      }
+    },
+    "interval": {
+      "direct": {
+        "tokens": 383,
+        "model": "deepseek-v4-flash",
+        "failed": [
+          1,
+          5,
+          6
+        ],
+        "checks": 10,
+        "fenced": false,
+        "source": "def interval(k, n):\n    if not (isinstance(k, int) and isinstance(n, int)):\n        raise ValueError(\"Both arguments must be plain ints\")\n    if not (0 <= k <= n):\n        raise ValueError(\"Require 0 <= k <= n\")\n    if n == 0:\n        if k == 0:\n            return (None, None)\n        else:\n            raise ValueError(\"n=0 only allowed with k=0\")\n    z = 1.96\n    if k == 0:\n        return (0.0, (z**2) / (n + z**2))\n    if k == n:\n        return (n / (n + z**2), 1.0)\n    p = k / n\n    denom = 1 + z**2 / n\n    centre = (p + z**2 / (2*n)) / denom\n    margin = z * ((p*(1-p)/n + z**2/(4*n**2)) ** 0.5) / denom\n    lower = centre - margin\n    upper = centre + margin\n    if lower < 0.0:\n        lower = 0.0\n    if upper > 1.0:\n        upper = 1.0\n    return (lower, upper)",
+        "sha256": "250518f97be27c717a3a1173f55dc2db9539e428dcdc61b78747ec0e9cde7db7"
+      },
+      "guided": {
+        "tokens": 412,
+        "model": "deepseek-v4-flash",
+        "failed": [
+          1
+        ],
+        "checks": 10,
+        "fenced": true,
+        "source": "```python\ndef interval(k, n):\n    if type(k) is not int or type(n) is not int:\n        raise ValueError(\"Both arguments must be plain ints\")\n    if not (0 <= k <= n):\n        raise ValueError(\"Condition 0 <= k <= n violated\")\n    if n == 0:\n        if k == 0:\n            return (None, None)\n        else:\n            raise ValueError(\"n=0 only allowed with k=0\")\n    z = 1.96\n    z2 = z * z\n    center = (k + z2 / 2) / (n + z2)\n    delta = z * ((k * (n - k) / n + z2 / 4) ** 0.5) / (n + z2)\n    low = center - delta\n    high = center + delta\n    if k == 0:\n        low = 0.0\n    if k == n:\n        high = 1.0\n    if low < 0.0:\n        low = 0.0\n    if high > 1.0:\n        high = 1.0\n    return (low, high)\n```",
+        "sha256": "7deea223d08de03e280191c60824d7e356faa84df4b143cb83282196db132ff7"
+      }
+    }
+  }
+}

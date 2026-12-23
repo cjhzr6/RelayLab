@@ -1,0 +1,1235 @@
+{
+  "cal": {
+    "D": [
+      {
+        "prompt": "f6ea908ddc81c75aeea240b04fd8e7b184d9937189be5fe7dac1c08f39fff7ff",
+        "model": "deepseek-v4-flash",
+        "tokens": 266,
+        "seconds": 2.2,
+        "finish": "stop",
+        "cash": "0",
+        "family": "sql",
+        "sha": "96d5f2bc2634529d51fe37f7733428dcbf6c5cedc115a5beccf8bea6ef7432d1",
+        "gate": true
+      },
+      {
+        "prompt": "0ba79103c60c75f2c96308f4a078cabf62c8a90fdc0ec2b24429bdc02bdeea3a",
+        "model": "deepseek-v4-flash",
+        "tokens": 342,
+        "seconds": 2.81,
+        "finish": "stop",
+        "cash": "0",
+        "family": "sql",
+        "sha": "adc86e59d5a47301b1e25a0ac49fd8b9e0d44e7e739b301ed6dff87871389991",
+        "gate": false
+      },
+      {
+        "prompt": "1fe97a486520077b0f77cf4af60bebb63ec9cb737a407d87318bd90d8c6c0b8e",
+        "model": "deepseek-v4-flash",
+        "tokens": 410,
+        "seconds": 3.25,
+        "finish": "stop",
+        "cash": "0",
+        "family": "sql",
+        "sha": "6e4f9851de633911e2d700ac4118a83f015dd55e530b5a0233d9f1fa5087caca",
+        "gate": false
+      },
+      {
+        "prompt": "6e090a06770f154800afffa76dac518c21be2e0309c1f83849995d69dc5b7f1e",
+        "model": "deepseek-v4-flash",
+        "tokens": 371,
+        "seconds": 2.97,
+        "finish": "stop",
+        "cash": "0",
+        "family": "sql",
+        "sha": "13691462e87d7a126036fd2045138873ae00a57bee2f6d1e22b1c367b67e4ffe",
+        "gate": false
+      },
+      {
+        "prompt": "ddd45d30130fec908f4b8210d2c62ba5b07f1440a04139efe04e3cc27b1551e5",
+        "model": "deepseek-v4-flash",
+        "tokens": 404,
+        "seconds": 4.16,
+        "finish": "stop",
+        "cash": "0",
+        "family": "sql",
+        "sha": "1bc563a92c68387a2176a8ae618c06a36d5e6c60d306d3774f41f9f79609c68e",
+        "gate": false
+      },
+      {
+        "prompt": "1c13bbec61e7a08e28264571c38f7980cf44f472408579b3d0a1a4017efb8f4e",
+        "model": "deepseek-v4-flash",
+        "tokens": 379,
+        "seconds": 3.23,
+        "finish": "stop",
+        "cash": "0",
+        "family": "sql",
+        "sha": "49c2cef5251a63845e14ea36b7e40f59e00e5fbdcf3eb3ff48ba57c8ae7faf27",
+        "gate": false
+      },
+      {
+        "prompt": "1c6ecd362b57e5c7979102d1ed74d948fbe0beeeab9e04caff91b255ca683b5a",
+        "model": "deepseek-v4-flash",
+        "tokens": 129,
+        "seconds": 0.94,
+        "finish": "stop",
+        "cash": "0",
+        "family": "test",
+        "sha": "cdee5e12dd15dccb616cf0112c387afef1d27db77cf464ef933edc8f9147b3fa",
+        "gate": false
+      },
+      {
+        "prompt": "254203e341c451b1901c5a3cb2c6a611ec116654debd05e27252119010c7e93a",
+        "model": "deepseek-v4-flash",
+        "tokens": 145,
+        "seconds": 1.12,
+        "finish": "stop",
+        "cash": "0",
+        "family": "test",
+        "sha": "d63101ef2e20e569a65b036dca730c71ed852443405b8e905433a6a9d21dfccf",
+        "gate": false
+      }
+    ],
+    "V": [
+      {
+        "prompt": "f6ea908ddc81c75aeea240b04fd8e7b184d9937189be5fe7dac1c08f39fff7ff",
+        "model": "deepseek-v4.1-flash",
+        "tokens": 949,
+        "seconds": 59.61,
+        "finish": "stop",
+        "cash": "0",
+        "family": "sql",
+        "sha": "eac62660c8b83f4444bb9f28b08dd27691f50a99bae9afb0895d2dd356842b7d",
+        "gate": false
+      },
+      {
+        "prompt": "0ba79103c60c75f2c96308f4a078cabf62c8a90fdc0ec2b24429bdc02bdeea3a",
+        "model": "deepseek-v4.1-flash",
+        "tokens": null,
+        "seconds": 75.2,
+        "finish": "ReadTimeout",
+        "cash": "0",
+        "family": "sql",
+        "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "gate": false
+      },
+      {
+        "prompt": "1fe97a486520077b0f77cf4af60bebb63ec9cb737a407d87318bd90d8c6c0b8e",
+        "model": "deepseek-v4.1-flash",
+        "tokens": 1405,
+        "seconds": 23.95,
+        "finish": "stop",
+        "cash": "0",
+        "family": "sql",
+        "sha": "d1c009300e55a6bc798c9a71ecaa19fd86dc954b6a880d3f23a932b40ad8d60d",
+        "gate": true
+      },
+      {
+        "prompt": "6e090a06770f154800afffa76dac518c21be2e0309c1f83849995d69dc5b7f1e",
+        "model": "deepseek-v4.1-flash",
+        "tokens": null,
+        "seconds": 75.2,
+        "finish": "ReadTimeout",
+        "cash": "0",
+        "family": "sql",
+        "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "gate": false
+      },
+      {
+        "prompt": "ddd45d30130fec908f4b8210d2c62ba5b07f1440a04139efe04e3cc27b1551e5",
+        "model": "deepseek-v4.1-flash",
+        "tokens": null,
+        "seconds": 75.2,
+        "finish": "ReadTimeout",
+        "cash": "0",
+        "family": "sql",
+        "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "gate": false
+      },
+      {
+        "prompt": "1c13bbec61e7a08e28264571c38f7980cf44f472408579b3d0a1a4017efb8f4e",
+        "model": "deepseek-v4.1-flash",
+        "tokens": 3246,
+        "seconds": 52.16,
+        "finish": "length",
+        "cash": "0",
+        "family": "sql",
+        "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "gate": false
+      },
+      {
+        "prompt": "1c6ecd362b57e5c7979102d1ed74d948fbe0beeeab9e04caff91b255ca683b5a",
+        "model": "deepseek-v4.1-flash",
+        "tokens": 1496,
+        "seconds": 23.62,
+        "finish": "stop",
+        "cash": "0",
+        "family": "test",
+        "sha": "11757a4cea26616c302000f1e5c338c6e3c063e122950ffca2e66f9afaa25278",
+        "gate": true
+      },
+      {
+        "prompt": "254203e341c451b1901c5a3cb2c6a611ec116654debd05e27252119010c7e93a",
+        "model": "deepseek-v4.1-flash",
+        "tokens": 1728,
+        "seconds": 30.19,
+        "finish": "stop",
+        "cash": "0",
+        "family": "test",
+        "sha": "ca519d7e34e7c63fdc3097a85a2f054676c255717872bbbcac00522742819521",
+        "gate": false
+      }
+    ],
+    "L": [
+      {
+        "prompt": "f6ea908ddc81c75aeea240b04fd8e7b184d9937189be5fe7dac1c08f39fff7ff",
+        "model": "qwen3.8-27b",
+        "tokens": 3246,
+        "seconds": 63.72,
+        "finish": "length",
+        "cash": "0",
+        "family": "sql",
+        "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "gate": false
+      },
+      {
+        "prompt": "0ba79103c60c75f2c96308f4a078cabf62c8a90fdc0ec2b24429bdc02bdeea3a",
+        "model": "qwen3.8-27b",
+        "tokens": 3261,
+        "seconds": 63.34,
+        "finish": "length",
+        "cash": "0",
+        "family": "sql",
+        "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "gate": false
+      },
+      {
+        "prompt": "1fe97a486520077b0f77cf4af60bebb63ec9cb737a407d87318bd90d8c6c0b8e",
+        "model": "qwen3.8-27b",
+        "tokens": 3265,
+        "seconds": 64.84,
+        "finish": "length",
+        "cash": "0",
+        "family": "sql",
+        "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "gate": false
+      },
+      {
+        "prompt": "6e090a06770f154800afffa76dac518c21be2e0309c1f83849995d69dc5b7f1e",
+        "model": "qwen3.8-27b",
+        "tokens": 3279,
+        "seconds": 64.89,
+        "finish": "length",
+        "cash": "0",
+        "family": "sql",
+        "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "gate": false
+      },
+      {
+        "prompt": "ddd45d30130fec908f4b8210d2c62ba5b07f1440a04139efe04e3cc27b1551e5",
+        "model": "qwen3.8-27b",
+        "tokens": 3261,
+        "seconds": 63.38,
+        "finish": "length",
+        "cash": "0",
+        "family": "sql",
+        "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "gate": false
+      },
+      {
+        "prompt": "1c13bbec61e7a08e28264571c38f7980cf44f472408579b3d0a1a4017efb8f4e",
+        "model": "qwen3.8-27b",
+        "tokens": 3272,
+        "seconds": 64.34,
+        "finish": "length",
+        "cash": "0",
+        "family": "sql",
+        "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "gate": false
+      },
+      {
+        "prompt": "1c6ecd362b57e5c7979102d1ed74d948fbe0beeeab9e04caff91b255ca683b5a",
+        "model": "qwen3.8-27b",
+        "tokens": 3205,
+        "seconds": 64.36,
+        "finish": "length",
+        "cash": "0",
+        "family": "test",
+        "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "gate": false
+      },
+      {
+        "prompt": "254203e341c451b1901c5a3cb2c6a611ec116654debd05e27252119010c7e93a",
+        "model": "qwen3.8-27b",
+        "tokens": 3211,
+        "seconds": 63.55,
+        "finish": "length",
+        "cash": "0",
+        "family": "test",
+        "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "gate": false
+      }
+    ],
+    "Q": [
+      {
+        "prompt": "f6ea908ddc81c75aeea240b04fd8e7b184d9937189be5fe7dac1c08f39fff7ff",
+        "public": "pass",
+        "tokens": 275,
+        "cash": "0.0004632",
+        "model": "qwen3.8-flash",
+        "finish": "stop",
+        "seconds": 1.81,
+        "family": "sql",
+        "sha": "01c85202b158cc559712bb45bbe371379181b951bf45ffc2e4aeca71bf7cf3be",
+        "gate": false
+      },
+      {
+        "prompt": "0ba79103c60c75f2c96308f4a078cabf62c8a90fdc0ec2b24429bdc02bdeea3a",
+        "public": "pass",
+        "tokens": 321,
+        "cash": "0.0005589",
+        "model": "qwen3.8-flash",
+        "finish": "stop",
+        "seconds": 1.88,
+        "family": "sql",
+        "sha": "2d247e16a498459b5e5edd921f7ba417c302788f1e8eb6467905c710b3716545",
+        "gate": true
+      },
+      {
+        "prompt": "1fe97a486520077b0f77cf4af60bebb63ec9cb737a407d87318bd90d8c6c0b8e",
+        "public": "pass",
+        "tokens": 662,
+        "cash": "0.001472",
+        "model": "qwen3.8-flash",
+        "finish": "stop",
+        "seconds": 4.34,
+        "family": "sql",
+        "sha": "3467e7ba759932c2b430c42ef818ba6c37b1a4a2646cb05de2cf509d0f4e0316",
+        "gate": true
+      },
+      {
+        "prompt": "6e090a06770f154800afffa76dac518c21be2e0309c1f83849995d69dc5b7f1e",
+        "public": "pass",
+        "tokens": 497,
+        "cash": "0.0009999",
+        "model": "qwen3.8-flash",
+        "finish": "stop",
+        "seconds": 2.83,
+        "family": "sql",
+        "sha": "7ddd4324c2ab3505f056efe938729221139eec72b08647e514ffd3fba47b514c",
+        "gate": true
+      },
+      {
+        "prompt": "ddd45d30130fec908f4b8210d2c62ba5b07f1440a04139efe04e3cc27b1551e5",
+        "public": "unsupported or invalid syntax",
+        "tokens": 544,
+        "cash": "0.001161",
+        "model": "qwen3.8-flash",
+        "finish": "stop",
+        "seconds": 3.61,
+        "family": "sql",
+        "sha": "fd0ae85e04edbc9f8f6ba38fa9ad628c9bcdde8bccdf6ba7d4e7e9e18dadd9d6",
+        "gate": false
+      },
+      {
+        "prompt": "1c13bbec61e7a08e28264571c38f7980cf44f472408579b3d0a1a4017efb8f4e",
+        "public": "missing",
+        "tokens": 2221,
+        "cash": "0.005668",
+        "model": "qwen3.8-flash",
+        "finish": "length",
+        "seconds": 21.66,
+        "family": "sql",
+        "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "gate": false
+      },
+      {
+        "prompt": "1c6ecd362b57e5c7979102d1ed74d948fbe0beeeab9e04caff91b255ca683b5a",
+        "public": "invalid input",
+        "tokens": 136,
+        "cash": "0.0001658",
+        "model": "qwen3.8-flash",
+        "finish": "stop",
+        "seconds": 0.86,
+        "family": "test",
+        "sha": "7326d6e53e93ec13ca381562f5ad239dcf3d6d45b138920c9359f1dc5f0cf62b",
+        "gate": false
+      },
+      {
+        "prompt": "254203e341c451b1901c5a3cb2c6a611ec116654debd05e27252119010c7e93a",
+        "public": "missed mutants",
+        "tokens": 160,
+        "cash": "0.0002192",
+        "model": "qwen3.8-flash",
+        "finish": "stop",
+        "seconds": 1.03,
+        "family": "test",
+        "sha": "b59ff04c259b73e6d71ee38d302f2253b791d22dc88c2d678c25a1baf4d3009e",
+        "gate": false
+      }
+    ]
+  },
+  "pairs": [
+    {
+      "order": "QD",
+      "wins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "seconds": 46.44,
+      "cash": 0.010708
+    },
+    {
+      "order": "DQ",
+      "wins": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "seconds": 56.89,
+      "cash": 0.0102448
+    },
+    {
+      "order": "QV",
+      "wins": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "seconds": 226.64,
+      "cash": 0.010708
+    },
+    {
+      "order": "QL",
+      "wins": [
+        1,
+        2,
+        3
+      ],
+      "seconds": 293.03,
+      "cash": 0.010708
+    },
+    {
+      "order": "DV",
+      "wins": [
+        0,
+        2,
+        6
+      ],
+      "seconds": 376.2,
+      "cash": 0.0
+    },
+    {
+      "order": "VD",
+      "wins": [
+        2,
+        6
+      ],
+      "seconds": 415.13,
+      "cash": 0.0
+    },
+    {
+      "order": "VL",
+      "wins": [
+        2,
+        6
+      ],
+      "seconds": 415.13,
+      "cash": 0.0
+    },
+    {
+      "order": "VQ",
+      "wins": [
+        2,
+        6
+      ],
+      "seconds": 415.13,
+      "cash": 0.0
+    },
+    {
+      "order": "DL",
+      "wins": [
+        0
+      ],
+      "seconds": 469.38,
+      "cash": 0.0
+    },
+    {
+      "order": "LD",
+      "wins": [],
+      "seconds": 512.42,
+      "cash": 0.0
+    },
+    {
+      "order": "LQ",
+      "wins": [],
+      "seconds": 512.42,
+      "cash": 0.0
+    },
+    {
+      "order": "LV",
+      "wins": [],
+      "seconds": 512.42,
+      "cash": 0.0
+    }
+  ],
+  "selected": "QD",
+  "rows": {
+    "D": [
+      {
+        "prompt": "ac1184889adeb55aa756c8a15402fa463fe92957ef9692bce3f6a55727591fc3",
+        "model": "deepseek-v4-flash",
+        "tokens": 267,
+        "seconds": 3.06,
+        "finish": "stop",
+        "cash": "0",
+        "family": "sql",
+        "sha": "2fd75c3497a760dcf9e890a360889528a5100595ec4d608c5d091cb7d79d8561",
+        "gate": true,
+        "ok": true
+      },
+      {
+        "prompt": "c726175ee57bf98dee84c9ce9931eb6d21fc0a55c44d8d62e51c5a9597e2ef03",
+        "model": "deepseek-v4-flash",
+        "tokens": 263,
+        "seconds": 2.25,
+        "finish": "stop",
+        "cash": "0",
+        "family": "sql",
+        "sha": "2707d6fdd684bf6d6ec8aeb71c12de5b1d357642b7ae7562053221d3460a8352",
+        "gate": true,
+        "ok": true
+      },
+      {
+        "prompt": "076e6823ab79e327b9397b8919443b9420b9b186163aff8b410f48d844ae5638",
+        "model": "deepseek-v4-flash",
+        "tokens": 275,
+        "seconds": 3.17,
+        "finish": "stop",
+        "cash": "0",
+        "family": "sql",
+        "sha": "775a7bdb9f7bc147d227eb0a28fcb91227382c985bd0915276eb08fac23eddbe",
+        "gate": true,
+        "ok": true
+      },
+      {
+        "prompt": "290455633f0de640edbee6dbc46425673df70ad2b656afea3a570b92f0516758",
+        "model": "deepseek-v4-flash",
+        "tokens": 228,
+        "seconds": 2.0,
+        "finish": "stop",
+        "cash": "0",
+        "family": "sql",
+        "sha": "e587651bbf9f64f160742b77893e82febf571c44bc48d441716a064b7cbbd9b3",
+        "gate": true,
+        "ok": true
+      },
+      {
+        "prompt": "6ca5fdb4f1c8ba392e02ebf55dd035c324c4073ab303211255aeb28ebf3a0b4b",
+        "model": "deepseek-v4-flash",
+        "tokens": 251,
+        "seconds": 1.84,
+        "finish": "stop",
+        "cash": "0",
+        "family": "sql",
+        "sha": "9d8d7bfa323e2a8e5c39d00f279d5562b2ccc785afb1f9f7a266ced67bb23a33",
+        "gate": false,
+        "ok": false
+      },
+      {
+        "prompt": "14334a644ee54d36aed0be820b7c5c9b66313ff1d542cb22126f342515fc9b9e",
+        "model": "deepseek-v4-flash",
+        "tokens": 355,
+        "seconds": 4.34,
+        "finish": "stop",
+        "cash": "0",
+        "family": "sql",
+        "sha": "26a0718a9943d89be5e9a2d262938e7ea681ef49642117e30b636857169a1eec",
+        "gate": true,
+        "ok": true
+      },
+      {
+        "prompt": "684e3a8e5c878ea92b1820837c957a5a6847306b30bca0ebb6bfe11ec97bfafc",
+        "model": "deepseek-v4-flash",
+        "tokens": 341,
+        "seconds": 4.03,
+        "finish": "stop",
+        "cash": "0",
+        "family": "sql",
+        "sha": "fd219fc3559d3b04624ffc8b44256ee0f2be7e8e9052c36802f2d3a04fde3d02",
+        "gate": false,
+        "ok": false
+      },
+      {
+        "prompt": "4246d215b9560cf8ae144d6a582bf6386f58b56c5c34efca6a23952cecacc7ee",
+        "model": "deepseek-v4-flash",
+        "tokens": 258,
+        "seconds": 2.72,
+        "finish": "stop",
+        "cash": "0",
+        "family": "sql",
+        "sha": "636cb5150cdbecf0af810187099f7ffbfa5dfdb974b21d17074ba8f79f843aed",
+        "gate": false,
+        "ok": false
+      },
+      {
+        "prompt": "d347d8ef757f4c4db610201850b88bb2117e397ced8f44e0c6244b093da4733b",
+        "model": "deepseek-v4-flash",
+        "tokens": 150,
+        "seconds": 1.44,
+        "finish": "stop",
+        "cash": "0",
+        "family": "test",
+        "sha": "5fb6bd3d647b0c970fbae41843cbc718dc425b6933f8bdbf60e5aef79ac40a59",
+        "gate": false,
+        "ok": false
+      },
+      {
+        "prompt": "87e4f131fd7fa26a57bb443c5b8bf54fdd926d4556b23338c27ab1a24e145778",
+        "model": "deepseek-v4-flash",
+        "tokens": 151,
+        "seconds": 1.2,
+        "finish": "stop",
+        "cash": "0",
+        "family": "test",
+        "sha": "3a64dd065b6042da5350c79dd5313cc331e54a8a18ba10ee1ea907bcf0d30a7e",
+        "gate": true,
+        "ok": true
+      },
+      {
+        "prompt": "97c371104d9c0f54c79b6a0f21851327d6fac983924a709db2e950d8f748dc45",
+        "model": "deepseek-v4-flash",
+        "tokens": 136,
+        "seconds": 1.05,
+        "finish": "stop",
+        "cash": "0",
+        "family": "test",
+        "sha": "b9328a47ddaeec387586b230b8e3ee08b898d682c02014e84401d04fb92e3f9d",
+        "gate": false,
+        "ok": false
+      },
+      {
+        "prompt": "09e79cdc97d7527453e0c56822074daf1fb5276915423e8cb0cc9ff031e30924",
+        "model": "deepseek-v4-flash",
+        "tokens": 132,
+        "seconds": 0.88,
+        "finish": "stop",
+        "cash": "0",
+        "family": "test",
+        "sha": "d02bdb4454f1181b8f247623f45f07c8c6c6bcff72bc7e4933d514d3857a2671",
+        "gate": false,
+        "ok": false
+      }
+    ],
+    "Q": [
+      {
+        "model": "qwen3.8-flash",
+        "finish": "stop",
+        "prompt": "ac1184889adeb55aa756c8a15402fa463fe92957ef9692bce3f6a55727591fc3",
+        "tokens": 294,
+        "cash": "0.0005164",
+        "seconds": 1.92,
+        "family": "sql",
+        "sha": "8c2cd2ef4797770efab62f930cede3df72f536e3b821ec2a7eb679612d48d6bf",
+        "gate": true,
+        "ok": true
+      },
+      {
+        "model": "qwen3.8-flash",
+        "finish": "stop",
+        "prompt": "c726175ee57bf98dee84c9ce9931eb6d21fc0a55c44d8d62e51c5a9597e2ef03",
+        "tokens": 311,
+        "cash": "0.0005623",
+        "seconds": 1.67,
+        "family": "sql",
+        "sha": "78e3dae3725f3874e29cb618fe58786250baa6466c29e09943b44a10056d3739",
+        "gate": true,
+        "ok": true
+      },
+      {
+        "model": "qwen3.8-flash",
+        "finish": "stop",
+        "prompt": "076e6823ab79e327b9397b8919443b9420b9b186163aff8b410f48d844ae5638",
+        "tokens": 334,
+        "cash": "0.0006206",
+        "seconds": 2.09,
+        "family": "sql",
+        "sha": "f4447da4780bb6eb8a02a18c29ce9e6c6b9f958d3e0880e4a40031944aaf09d9",
+        "gate": true,
+        "ok": true
+      },
+      {
+        "model": "qwen3.8-flash",
+        "finish": "stop",
+        "prompt": "290455633f0de640edbee6dbc46425673df70ad2b656afea3a570b92f0516758",
+        "tokens": 231,
+        "cash": "0.0003273",
+        "seconds": 1.22,
+        "family": "sql",
+        "sha": "51dc9b03d54bc9f0730e01cf1dbea6ab2ee002fd252a94435a0a3f70f9644397",
+        "gate": true,
+        "ok": true
+      },
+      {
+        "model": "qwen3.8-flash",
+        "finish": "stop",
+        "prompt": "6ca5fdb4f1c8ba392e02ebf55dd035c324c4073ab303211255aeb28ebf3a0b4b",
+        "tokens": 289,
+        "cash": "0.0004858",
+        "seconds": 1.72,
+        "family": "sql",
+        "sha": "abb26e4c915fbd318ae31842303cf06bc8e4ce794a028d1f82ca32eba0f9b419",
+        "gate": false,
+        "ok": false
+      },
+      {
+        "model": "qwen3.8-flash",
+        "finish": "stop",
+        "prompt": "14334a644ee54d36aed0be820b7c5c9b66313ff1d542cb22126f342515fc9b9e",
+        "tokens": 443,
+        "cash": "0.0008959",
+        "seconds": 2.72,
+        "family": "sql",
+        "sha": "359f75f5d920321782186fcd0ea7d4a6102ce45ada3a7b116eb635a8cd700f85",
+        "gate": false,
+        "ok": false
+      },
+      {
+        "model": "qwen3.8-flash",
+        "finish": "stop",
+        "prompt": "684e3a8e5c878ea92b1820837c957a5a6847306b30bca0ebb6bfe11ec97bfafc",
+        "tokens": 419,
+        "cash": "0.0008216",
+        "seconds": 2.64,
+        "family": "sql",
+        "sha": "df24bc0d3aff8026d637587dd762fd04bfa5900bc1d2e58e16e295bda4f8eac0",
+        "gate": true,
+        "ok": true
+      },
+      {
+        "model": "qwen3.8-flash",
+        "finish": "stop",
+        "prompt": "4246d215b9560cf8ae144d6a582bf6386f58b56c5c34efca6a23952cecacc7ee",
+        "tokens": 273,
+        "cash": "0.0004407",
+        "seconds": 1.64,
+        "family": "sql",
+        "sha": "474998435588c51d800187f256cc2a4af1c6b2c95f84aaa1577f04a3f24cfbd6",
+        "gate": true,
+        "ok": true
+      },
+      {
+        "model": "qwen3.8-flash",
+        "finish": "stop",
+        "prompt": "d347d8ef757f4c4db610201850b88bb2117e397ced8f44e0c6244b093da4733b",
+        "tokens": 130,
+        "cash": "0.0001477",
+        "seconds": 0.89,
+        "family": "test",
+        "sha": "cccc52ce51c803ce0e314df1640944701a453ffd66a17a3d1850fcdb967f921e",
+        "gate": false,
+        "ok": false
+      },
+      {
+        "model": "qwen3.8-flash",
+        "finish": "stop",
+        "prompt": "87e4f131fd7fa26a57bb443c5b8bf54fdd926d4556b23338c27ab1a24e145778",
+        "tokens": 144,
+        "cash": "0.0001836",
+        "seconds": 0.89,
+        "family": "test",
+        "sha": "97ae9ff2bd36743563623851a1522fa697c8a05641b3cea8493245251e5457a7",
+        "gate": false,
+        "ok": false
+      },
+      {
+        "model": "qwen3.8-flash",
+        "finish": "stop",
+        "prompt": "97c371104d9c0f54c79b6a0f21851327d6fac983924a709db2e950d8f748dc45",
+        "tokens": 148,
+        "cash": "0.0001887",
+        "seconds": 1.02,
+        "family": "test",
+        "sha": "a7bf5c5c60513af3c3b3d6d74c62877e2599f235cc6d47ec7954bc19223c8f66",
+        "gate": false,
+        "ok": false
+      },
+      {
+        "model": "qwen3.8-flash",
+        "finish": "stop",
+        "prompt": "09e79cdc97d7527453e0c56822074daf1fb5276915423e8cb0cc9ff031e30924",
+        "tokens": 148,
+        "cash": "0.0001982",
+        "seconds": 0.86,
+        "family": "test",
+        "sha": "69576aa74d1d714053686584c0843bd97e87f40158c14ae1ffced3f28cb0038b",
+        "gate": true,
+        "ok": true
+      }
+    ]
+  },
+  "policies": {
+    "single-D": {
+      "trace": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D",
+        "D",
+        "D",
+        "D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
+      "escalate": [
+        4,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "calls": 12,
+      "seconds": 27.98,
+      "tokens": 2807,
+      "unknown": 0,
+      "cash": 0.0,
+      "independent": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        9
+      ],
+      "false_pass": []
+    },
+    "single-Q": {
+      "trace": [
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q"
+      ],
+      "escalate": [
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "calls": 12,
+      "seconds": 19.28,
+      "tokens": 3164,
+      "unknown": 0,
+      "cash": 0.0053888,
+      "independent": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        11
+      ],
+      "false_pass": []
+    },
+    "QD-3": {
+      "trace": [
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "QD",
+        "QD",
+        "Q",
+        "Q",
+        "QD",
+        "Q",
+        "Q",
+        "Q"
+      ],
+      "escalate": [
+        4,
+        8,
+        9,
+        10
+      ],
+      "calls": 15,
+      "seconds": 26.9,
+      "tokens": 3920,
+      "unknown": 0,
+      "cash": 0.0053888,
+      "independent": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        11
+      ],
+      "false_pass": []
+    },
+    "QD-12": {
+      "trace": [
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "QD",
+        "QD",
+        "Q",
+        "Q",
+        "QD",
+        "QD",
+        "QD",
+        "Q"
+      ],
+      "escalate": [
+        4,
+        8,
+        10
+      ],
+      "calls": 17,
+      "seconds": 29.15,
+      "tokens": 4207,
+      "unknown": 0,
+      "cash": 0.0053888,
+      "independent": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "false_pass": []
+    },
+    "DQ-3": {
+      "trace": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "DQ",
+        "D",
+        "DQ",
+        "DQ",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
+      "escalate": [
+        4,
+        8,
+        10,
+        11
+      ],
+      "calls": 15,
+      "seconds": 33.98,
+      "tokens": 3788,
+      "unknown": 0,
+      "cash": 0.0017481,
+      "independent": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        9
+      ],
+      "false_pass": []
+    },
+    "DQ-12": {
+      "trace": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "DQ",
+        "D",
+        "DQ",
+        "DQ",
+        "DQ",
+        "D",
+        "DQ",
+        "DQ"
+      ],
+      "escalate": [
+        4,
+        8,
+        10
+      ],
+      "calls": 18,
+      "seconds": 36.75,
+      "tokens": 4214,
+      "unknown": 0,
+      "cash": 0.0022827,
+      "independent": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "false_pass": []
+    },
+    "online": {
+      "trace": [
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "QD",
+        "QD",
+        "Q",
+        "Q",
+        "QD",
+        "Q",
+        "Q",
+        "Q"
+      ],
+      "escalate": [
+        4,
+        8,
+        9,
+        10
+      ],
+      "calls": 15,
+      "seconds": 26.9,
+      "tokens": 3920,
+      "unknown": 0,
+      "cash": 0.0053888,
+      "independent": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        11
+      ],
+      "false_pass": []
+    },
+    "frozen": {
+      "trace": [
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "QD",
+        "QD",
+        "Q",
+        "Q",
+        "QD",
+        "Q",
+        "Q",
+        "Q"
+      ],
+      "escalate": [
+        4,
+        8,
+        9,
+        10
+      ],
+      "calls": 15,
+      "seconds": 26.9,
+      "tokens": 3920,
+      "unknown": 0,
+      "cash": 0.0053888,
+      "independent": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        11
+      ],
+      "false_pass": []
+    },
+    "fifo": {
+      "trace": [
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "QD",
+        "QD",
+        "Q",
+        "Q",
+        "QD",
+        "Q",
+        "Q",
+        "Q"
+      ],
+      "escalate": [
+        4,
+        8,
+        9,
+        10
+      ],
+      "calls": 15,
+      "seconds": 26.9,
+      "tokens": 3920,
+      "unknown": 0,
+      "cash": 0.0053888,
+      "independent": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        11
+      ],
+      "false_pass": []
+    },
+    "one": {
+      "trace": [
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "Q"
+      ],
+      "escalate": [
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "calls": 12,
+      "seconds": 19.28,
+      "tokens": 3164,
+      "unknown": 0,
+      "cash": 0.0053888,
+      "independent": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        11
+      ],
+      "false_pass": []
+    },
+    "uncapped": {
+      "trace": [
+        "Q",
+        "Q",
+        "Q",
+        "Q",
+        "QD",
+        "QD",
+        "Q",
+        "Q",
+        "QD",
+        "QD",
+        "QD",
+        "Q"
+      ],
+      "escalate": [
+        4,
+        8,
+        10
+      ],
+      "calls": 17,
+      "seconds": 29.15,
+      "tokens": 4207,
+      "unknown": 0,
+      "cash": 0.0053888,
+      "independent": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        11
+      ],
+      "false_pass": []
+    }
+  },
+  "rescue": {
+    "usage": {
+      "input_tokens": 16398,
+      "cached_input_tokens": 10624,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 179,
+      "reasoning_output_tokens": 58
+    },
+    "seconds": 16.8,
+    "wins": [
+      4,
+      8,
+      9,
+      10
+    ]
+  },
+  "direct": {
+    "usage": {
+      "input_tokens": 17424,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 859,
+      "reasoning_output_tokens": 94
+    },
+    "seconds": 30.75,
+    "wins": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  }
+}
